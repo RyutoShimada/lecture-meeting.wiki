@@ -1,6 +1,7 @@
 # レクチャー会
 
 ## GitHub / Sourcetree
+[GitHub / Sourcetree](https://github.com/RyutoShimada/lecture-meeting/wiki/GitHub---Sourcetree)
 
 ## Animation / Animator
 
