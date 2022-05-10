@@ -6,6 +6,6 @@
 
 ## [Tilemap](https://github.com/RyutoShimada/lecture-meeting/wiki/Tilemap)
 
-## UI (text / button / image)
+## [UI (text / button / image)](https://github.com/RyutoShimada/lecture-meeting/wiki/UI-(text---button---image))
 
 ## Particle System
