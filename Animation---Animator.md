@@ -12,7 +12,10 @@
 
 2. UnityHub にログインしているメールアドレスで、AssetStore にログイン又は新規登録
 
-3. ダウンロードが終わったら、
+3. ダウンロードが終わったら、フォルダをクリックすると下記のような確認が出てくるので、Unity Editor を開くをクリック
+
+![Bandits - Pixel Art _ 2D Characters _ Unity Asset Store - Google Chrome 2022_05_11 20_02_57](https://user-images.githubusercontent.com/75156278/167835152-8b79d3ee-dcff-4959-8749-033ed387443c.png)
+
 
 4. 必要なものだけをインポート
 
