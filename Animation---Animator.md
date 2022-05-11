@@ -1,10 +1,20 @@
-Animation / Animator とは  
+## Animation / Animator とは  
+オブジェクトをアニメーションさせる
 
-1. [AssetStore](https://assetstore.unity.com/packages/2d/characters/bandits-pixel-art-104130#description)
+## 基礎01
+
+## 基礎02
+
+## 基礎03
+
+## 実践
+1. [AssetStore](https://assetstore.unity.com/packages/2d/characters/bandits-pixel-art-104130#description) でアセットをダウンロード
 
 2. UnityHub にログインしているメールアドレスで、AssetStore にログイン又は新規登録
 
-3. 必要なものだけをインポート
+3. ダウンロードが終わったら、
+
+4. 必要なものだけをインポート
 
 ![lecture-meeting - 02_Scene - Windows, Mac, Linux - Unity 2021 2 14f1 Personal _DX11_ 2022_05_11 18_53_49](https://user-images.githubusercontent.com/75156278/167833757-692bb1e5-0cc6-4a5d-bbeb-b93000d3aa8a.png)
 
