@@ -1,4 +1,53 @@
 Animation / Animator とは  
 
-下記のURLからアセットをダウンロード。  
-[https://assetstore.unity.com/packages/2d/characters/bandits-pixel-art-104130#description](https://assetstore.unity.com/packages/2d/characters/bandits-pixel-art-104130#description)
+1. [AssetStore](https://assetstore.unity.com/packages/2d/characters/bandits-pixel-art-104130#description)
+
+2. UnityHub にログインしているメールアドレスで、AssetStore にログイン又は新規登録
+
+3. 必要なものだけをインポート
+
+![lecture-meeting - 02_Scene - Windows, Mac, Linux - Unity 2021 2 14f1 Personal _DX11_ 2022_05_11 18_53_49](https://user-images.githubusercontent.com/75156278/167833757-692bb1e5-0cc6-4a5d-bbeb-b93000d3aa8a.png)
+
+4. 
+```
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+[RequireComponent(typeof(Rigidbody2D))]
+[RequireComponent(typeof(Animator))]
+public class Player : MonoBehaviour
+{
+    [SerializeField]
+    float _speed = 15f;
+
+    Rigidbody2D _rb2d = default;
+    Animator _anim = default;
+
+    void Start()
+    {
+        TryGetComponent(out _rb2d);
+        TryGetComponent(out _anim);
+    }
+    
+    void Update()
+    {
+        float x = Input.GetAxisRaw("Horizontal");
+
+        var velo = _rb2d.velocity;
+
+        if (x != 0)
+        {
+            velo.x = x * _speed;
+            // Œü‚«‚ð•Ï‚¦‚é
+            transform.localScale = new Vector3(-x, transform.localScale.y, transform.localScale.y);
+        }
+        else
+        {
+            velo.x = 0;
+        }
+
+        _rb2d.velocity = velo;
+    }
+}
+```
