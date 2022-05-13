@@ -5,9 +5,9 @@
 
 ### ・[GitHub / Sourcetree](https://github.com/RyutoShimada/lecture-meeting/wiki/GitHub---Sourcetree)
 
-### ・[UI (text / button / image)](https://github.com/RyutoShimada/lecture-meeting/wiki/UI-(text---button---image))
-
 ### ・[Tilemap](https://github.com/RyutoShimada/lecture-meeting/wiki/Tilemap)
+
+### ・[UI (text / button / image)](https://github.com/RyutoShimada/lecture-meeting/wiki/UI-(text---button---image))
 
 ### ・[Animation / Animator](https://github.com/RyutoShimada/lecture-meeting/wiki/Animation---Animator)
 
