@@ -1,25 +1,16 @@
 ## Animation / Animator とは  
 オブジェクトをアニメーションさせる
 
-## こんなことが出来るよ
+### こんなことが出来るよ
 
+![animation01_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168296579-54496cac-b1be-4fd7-8c26-be565dd57453.gif)  
+position をアニメーションさせることで、移動させることができる
 
-https://user-images.githubusercontent.com/75156278/168292560-6c0f6ffd-be20-44b2-952a-04a93780306c.mp4
+![animation03_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168297547-85f6c26d-fafc-43c0-8488-e57c32d6d6fb.gif)
 
+![animation04_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168297566-0d0e2bd6-5fb3-4cf6-a765-2bae9eb987c0.gif)
 
-https://user-images.githubusercontent.com/75156278/168292598-988122ae-1040-4b55-9c22-47cedc98ba77.mp4
-
-
-https://user-images.githubusercontent.com/75156278/168292620-fdb7244f-23ff-4304-91cc-fbfdb44354a4.mp4
-
-
-https://user-images.githubusercontent.com/75156278/168292643-f9f72587-0c05-4713-8ba5-baf71ad629f0.mp4
-
-
-https://user-images.githubusercontent.com/75156278/168292661-8f1ede1e-53b7-47c1-bc2a-ce1c86853dd2.mp4
-
-
-
+![animation05_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168297595-39fc0a93-7468-425b-ad7a-0af68a0d1b61.gif)
 
 
 ## 基礎01
