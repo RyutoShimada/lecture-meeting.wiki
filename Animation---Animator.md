@@ -4,13 +4,17 @@
 ### こんなことが出来るよ
 
 ![animation01_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168296579-54496cac-b1be-4fd7-8c26-be565dd57453.gif)  
-position をアニメーションさせることで、移動させることができる
+"position" をアニメーションさせることで、移動させることができる
 
-![animation03_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168297547-85f6c26d-fafc-43c0-8488-e57c32d6d6fb.gif)
+![animation03_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168297547-85f6c26d-fafc-43c0-8488-e57c32d6d6fb.gif)  
+"scale" と "color" をアニメーションさせるとこんな感じ
 
-![animation04_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168297566-0d0e2bd6-5fb3-4cf6-a765-2bae9eb987c0.gif)
+### これらを組み合わせると...  
+![animation04_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168297566-0d0e2bd6-5fb3-4cf6-a765-2bae9eb987c0.gif)  
+スライムっぽい動きをさせたり...  
 
-![animation05_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168297595-39fc0a93-7468-425b-ad7a-0af68a0d1b61.gif)
+![animation05_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168297595-39fc0a93-7468-425b-ad7a-0af68a0d1b61.gif)  
+ダメージを受けたような動きをさせたりできる
 
 
 ## 基礎01
