@@ -1,6 +1,27 @@
 ## Animation / Animator とは  
 オブジェクトをアニメーションさせる
 
+## こんなことが出来るよ
+
+
+https://user-images.githubusercontent.com/75156278/168292560-6c0f6ffd-be20-44b2-952a-04a93780306c.mp4
+
+
+https://user-images.githubusercontent.com/75156278/168292598-988122ae-1040-4b55-9c22-47cedc98ba77.mp4
+
+
+https://user-images.githubusercontent.com/75156278/168292620-fdb7244f-23ff-4304-91cc-fbfdb44354a4.mp4
+
+
+https://user-images.githubusercontent.com/75156278/168292643-f9f72587-0c05-4713-8ba5-baf71ad629f0.mp4
+
+
+https://user-images.githubusercontent.com/75156278/168292661-8f1ede1e-53b7-47c1-bc2a-ce1c86853dd2.mp4
+
+
+
+
+
 ## 基礎01
 
 ## 基礎02
