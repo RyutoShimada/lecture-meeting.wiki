@@ -67,8 +67,6 @@ Animatorコンポーネントの **Controller** に先ほど作った AnimatorCo
 これですべての準備が整いました  
 
 ## 基本操作  
-### アニメーションを作る  
-
 ![Animation](https://user-images.githubusercontent.com/75156278/168420306-07f711b4-7987-4273-9f11-ec3713ff8395.png)　　
 
 Animatorウィンドウ -> NewStateを選択 -> Motion に先ほど作成した Animation をアサイン  
@@ -79,8 +77,47 @@ Animatorウィンドウ -> NewStateを選択 -> Motion に先ほど作成した 
 
 ![スクリーンショット (38)](https://user-images.githubusercontent.com/75156278/168420210-df3cf041-dde1-440e-b184-a0288c9cc682.png)  
 
-次に、Animator コンポーネントをアタッチした **GameObject を選択した状態**で、Animationウィンドウを開く
+次に、Animator コンポーネントをアタッチした **GameObject を選択した状態**で、Animationウィンドウを開く  
 
+### ここからアニメーションを作っていきます  
+
+![4381bcad43a45ac6e5f02fcd43c1b4c2](https://user-images.githubusercontent.com/75156278/168421459-bcdc7dcb-c2b9-4f0e-b71c-2d02eb9c5490.png)  
+
+録画マークを左クリックして、赤く変化するのを確認してください  
+
+![スクリーンショット (41)](https://user-images.githubusercontent.com/75156278/168421490-6f9eb4b0-2595-4847-9d26-e7d564bbd110.png)  
+
+Inspector -> Transform -> Position -> 右クリック -> Add Key を選択  
+
+![スクリーンショット (42)](https://user-images.githubusercontent.com/75156278/168421529-e42ca75a-fbad-45f1-becc-8d0a5997342d.png)  
+
+Animation ウィンドウに Position の項目が追加されたことを確認してください  
+
+![スクリーンショット (43)](https://user-images.githubusercontent.com/75156278/168421587-3ff08a32-6774-448c-83f1-8c7ea062602e.png)  
+
+白いスクロールバーを移動させて、次の Position を設定していきます  
+**移動方法は3つ**あります  
+
+![スクリーンショット (45)](https://user-images.githubusercontent.com/75156278/168421690-64fa72c7-ad69-4e98-ad5c-216e0322c171.png)  
+
+1. 左上の小さい四角の中の数値を変更する  
+2. 時間が表示されている範囲を左クリックして変更する  
+
+![AnimationScrollBar_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168421740-d1c29bdd-1255-40f6-b73c-fe9c935d92af.gif)  
+
+3. スクロールバーを長押ししながら移動させる <- よく使ってる  
+
+状況に応じてやり方を変えてみてください  
+
+
+
+2Dゲームでよくアニメーションさせるものは、以下の5つです  
+
+### ・ Position
+### ・ Rotation
+### ・ Scale
+### ・ Sprite
+### ・ Color
 
 ## 実践
 1. [AssetStore](https://assetstore.unity.com/packages/2d/characters/bandits-pixel-art-104130#description) でアセットをダウンロード
