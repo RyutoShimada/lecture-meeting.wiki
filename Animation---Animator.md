@@ -19,6 +19,7 @@
 
 
 ## 基礎01
+![animator_controller](https://user-images.githubusercontent.com/75156278/168417158-009a049c-4308-4f6e-8c71-6679174e18da.png)
 
 ## 基礎02
 
