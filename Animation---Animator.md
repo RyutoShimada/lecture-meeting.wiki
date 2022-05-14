@@ -31,7 +31,7 @@ Project ウィンドウ内で、右クッリク -> Create -> Animator Controller
 
 ![Animation](https://user-images.githubusercontent.com/75156278/168418130-1a40b5c0-0e6f-40b8-883e-df47d13c6ef6.png)  
 
-見やすい位置にドラッグアンドドロップする  
+見やすい位置にドラッグ＆ドロップする  
 
 
 ![スクリーンショット (26)](https://user-images.githubusercontent.com/75156278/168418170-b25cad8c-24db-412b-a64e-dd866c46c7a1.png)  
@@ -41,11 +41,32 @@ Animator ウィンドウ内で右クッリク -> Create State -> Empty
 ![スクリーンショット (28)](https://user-images.githubusercontent.com/75156278/168418281-d5744c83-234e-4bd3-bf9b-dff84db5441d.png)  
 
 上記の画像のように、オレンジ色のものが表示されているのを確認する  
-これで AnimatorController は準備完了
+これで AnimatorController の準備完了  
 
-## 基礎02
+### 2. Animation を作成  
 
-## 基礎03
+![スクリーンショット (33)](https://user-images.githubusercontent.com/75156278/168418788-d56942c8-c037-457e-b010-d52644825ea7.png)  
+
+Project ウィンドウ内で、右クッリク -> Create -> Animation  
+名前をテキトーにつける  
+
+![スクリーンショット (34)](https://user-images.githubusercontent.com/75156278/168418829-03f3f2c9-db2b-426c-aebc-f2f9269c8b28.png)  
+
+ダブルクリックすると、Animationウィンドウが出てくるので、見やすい位置にドラッグ＆ドロップ  
+これで Animation の準備完了  
+
+### 3. コンポーネントを設定  
+
+![スクリーンショット (29)](https://user-images.githubusercontent.com/75156278/168418916-314ffe4c-28be-48ff-8d51-b31cdb19ebf3.png)  
+
+テキトーな GameObject (EmptyはNG) に **Animator** コンポーネントをアタッチ  
+
+![スライド1](https://user-images.githubusercontent.com/75156278/168419273-f85f02e8-185d-4ac3-944d-20f6fe982ee2.PNG)  
+
+Animatorコンポーネントの **Controller** に先ほど作った AnimatorController をアサイン  
+これですべての準備が整いました  
+
+## 基本操作  
 
 ## 実践
 1. [AssetStore](https://assetstore.unity.com/packages/2d/characters/bandits-pixel-art-104130#description) でアセットをダウンロード
