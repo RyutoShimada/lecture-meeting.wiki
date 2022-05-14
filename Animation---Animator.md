@@ -23,7 +23,7 @@
 
 ![animator_controller](https://user-images.githubusercontent.com/75156278/168417158-009a049c-4308-4f6e-8c71-6679174e18da.png)  
 
-Project ウィンドウ内で、右クッリク -> Create -> Animator Controller  
+Project ウィンドウ内で、右クリック -> Create -> Animator Controller  
 
 ![スクリーンショット (23)](https://user-images.githubusercontent.com/75156278/168417767-dcaa45ac-1e0f-46c4-95f6-6ebc9c80c654.png)  
 
@@ -36,7 +36,7 @@ Project ウィンドウ内で、右クッリク -> Create -> Animator Controller
 
 ![スクリーンショット (26)](https://user-images.githubusercontent.com/75156278/168418170-b25cad8c-24db-412b-a64e-dd866c46c7a1.png)  
 
-Animator ウィンドウ内で右クッリク -> Create State -> Empty  
+Animator ウィンドウ内で右クリック -> Create State -> Empty  
 
 ![スクリーンショット (28)](https://user-images.githubusercontent.com/75156278/168418281-d5744c83-234e-4bd3-bf9b-dff84db5441d.png)  
 
@@ -67,6 +67,20 @@ Animatorコンポーネントの **Controller** に先ほど作った AnimatorCo
 これですべての準備が整いました  
 
 ## 基本操作  
+### アニメーションを作る  
+
+![Animation](https://user-images.githubusercontent.com/75156278/168420306-07f711b4-7987-4273-9f11-ec3713ff8395.png)　　
+
+Animatorウィンドウ -> NewStateを選択 -> Motion に先ほど作成した Animation をアサイン  
+
+![スクリーンショット (37)](https://user-images.githubusercontent.com/75156278/168420128-af847d4e-ceeb-4635-b75a-9ed58a5c8ccf.png)  
+
+ついでに、 Animation State の名前を変更しておきましょう ( 今回は TestState にします )  
+
+![スクリーンショット (38)](https://user-images.githubusercontent.com/75156278/168420210-df3cf041-dde1-440e-b184-a0288c9cc682.png)  
+
+次に、Animator コンポーネントをアタッチした **GameObject を選択した状態**で、Animationウィンドウを開く
+
 
 ## 実践
 1. [AssetStore](https://assetstore.unity.com/packages/2d/characters/bandits-pixel-art-104130#description) でアセットをダウンロード
