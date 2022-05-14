@@ -1,6 +1,4 @@
-## Animation / Animator とは  
-オブジェクトをアニメーションさせる
-
+## Animation / Animator を使ってできること  
 ### こんなことが出来るよ
 
 ![animation01_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168296579-54496cac-b1be-4fd7-8c26-be565dd57453.gif)  
@@ -14,7 +12,10 @@
 スライムっぽい動きをさせたり...  
 
 ![animation05_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168297595-39fc0a93-7468-425b-ad7a-0af68a0d1b61.gif)  
-ダメージを受けたような動きをさせたりできる
+ダメージを受けたような動きをさせたりできる  
+
+### なんとプログラミングを一切書かないで出来る！
+※プログラミングと組み合わせると、さらに幅広いことが出来る
 
 
 ## 基礎01
