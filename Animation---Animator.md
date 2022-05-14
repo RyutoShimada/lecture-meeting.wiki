@@ -18,7 +18,8 @@
 ※プログラミングと組み合わせると、さらに幅広いことが出来る
 
 
-## 基礎01
+## 基本的な操作
+### 1. AnimatorController を作成  
 ![animator_controller](https://user-images.githubusercontent.com/75156278/168417158-009a049c-4308-4f6e-8c71-6679174e18da.png)
 
 ## 基礎02
