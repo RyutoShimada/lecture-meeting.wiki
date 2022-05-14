@@ -18,9 +18,30 @@
 ※プログラミングと組み合わせると、さらに幅広いことが出来る
 
 
-## 基本的な操作
+## 準備
 ### 1. AnimatorController を作成  
-![animator_controller](https://user-images.githubusercontent.com/75156278/168417158-009a049c-4308-4f6e-8c71-6679174e18da.png)
+
+![animator_controller](https://user-images.githubusercontent.com/75156278/168417158-009a049c-4308-4f6e-8c71-6679174e18da.png)  
+
+Project ウィンドウ内で、右クッリク -> Create -> Animator Controller  
+
+![スクリーンショット (23)](https://user-images.githubusercontent.com/75156278/168417767-dcaa45ac-1e0f-46c4-95f6-6ebc9c80c654.png)  
+
+作成した AnimatorController をダブルクリックすると、Animator ウィンドウが開く  
+
+![Animation](https://user-images.githubusercontent.com/75156278/168418130-1a40b5c0-0e6f-40b8-883e-df47d13c6ef6.png)  
+
+見やすい位置にドラッグアンドドロップする  
+
+
+![スクリーンショット (26)](https://user-images.githubusercontent.com/75156278/168418170-b25cad8c-24db-412b-a64e-dd866c46c7a1.png)  
+
+Animator ウィンドウ内で右クッリク -> Create State -> Empty  
+
+![スクリーンショット (28)](https://user-images.githubusercontent.com/75156278/168418281-d5744c83-234e-4bd3-bf9b-dff84db5441d.png)  
+
+上記の画像のように、オレンジ色のものが表示されているのを確認する  
+これで AnimatorController は準備完了
 
 ## 基礎02
 
