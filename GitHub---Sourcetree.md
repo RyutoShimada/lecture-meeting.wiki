@@ -1,7 +1,6 @@
 ## GitHub / Sourcetree を使って出来ること
 下記のファイルをダウンロードしてください。  
-[GitHub_Sourcetreeを学ぶ.zip](https://github.com/RyutoShimada/lecture-meeting/files/8667843/GitHub_Sourcetree.zip)　　
-
+[GitHub_Sourcetreeを学ぶ.pdf](https://github.com/RyutoShimada/lecture-meeting/files/8694332/GitHub_Sourcetree.pdf)  
 
 ## よく分からなかった人向けに...
 最初は分からなくて当然です。  
