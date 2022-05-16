@@ -168,7 +168,7 @@ Animationウィンドウの **Curves** を左クリックすると、曲線が�
 
 ![スクリーンショット 2022-05-16 161232](https://user-images.githubusercontent.com/75156278/168538501-55f0d91a-95b6-40c9-aa7b-74dc2ff80dd9.png)  
 
-このままだと編集しにくいので、Position の左にある▼を左クリックし、Psition.x を左クリックすると、赤い曲線のみ表示されます  
+このままだと編集しにくいので、Position の左にある▶を左クリックし、Psition.x を左クリックすると、赤い曲線のみ表示されます  
 
 
 
