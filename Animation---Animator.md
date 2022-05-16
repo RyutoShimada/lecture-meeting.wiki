@@ -98,9 +98,12 @@ Animation ウィンドウに Position の項目が追加されたことを確認
 白いスクロールバーを移動させて、次の Position を設定していきます  
 **移動方法は3つ**あります  
 
-![スクリーンショット (45)](https://user-images.githubusercontent.com/75156278/168421690-64fa72c7-ad69-4e98-ad5c-216e0322c171.png)  
+![976980673d8b6a8196ad35678eac7c80_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168527403-b47a91a8-1935-418d-8d8e-d0a661fea7fb.gif)  
 
 1. 左上の小さい四角の中の数値を変更する  
+
+![b10926f760d7d803773cb5bd44a3e78f_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168527380-32869a15-292f-4a4a-b3c0-30e2ae05982e.gif)  
+
 2. 時間が表示されている範囲を左クリックして変更する  
 
 ![AnimationScrollBar_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168421740-d1c29bdd-1255-40f6-b73c-fe9c935d92af.gif)  
