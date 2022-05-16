@@ -160,7 +160,7 @@ Animationウィンドウの再生ボタンを左クリックして、上記の�
 
 どこかぎこちない気がしますね  
 中央に近づくときに若干減速しています  
-もっとスムーズに一定の速さで往復してほしいので、修正します  
+もっとスムーズに一定の速さで往復してほしいので、細かい修正をしていきます  
 
 ![スクリーンショット 2022-05-16 160510](https://user-images.githubusercontent.com/75156278/168537502-400aeee0-85b0-445a-aa48-172e528d0e4e.png)  
 
@@ -169,6 +169,46 @@ Animationウィンドウの **Curves** を左クリックすると、曲線が�
 ![スクリーンショット 2022-05-16 161232](https://user-images.githubusercontent.com/75156278/168538501-55f0d91a-95b6-40c9-aa7b-74dc2ff80dd9.png)  
 
 このままだと編集しにくいので、Position の左にある▶を左クリックし、Psition.x を左クリックすると、赤い曲線のみ表示されます  
+
+![スクリーンショット 2022-05-16 162121](https://user-images.githubusercontent.com/75156278/168540980-8d2287c7-5555-41d9-931c-2aabc3bf965d.png)  
+
+曲線の各所に点があるのを確認してください  
+この点が、先ほど設定した数値です  
+
+![ed611c532dfb38c5f5a140687f09ba20_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168541534-1b12a1b8-a6f7-4eba-88be-0cf98666f518.gif)  
+
+好きなところで、ダブルクリックすると増やせます  
+
+![08c67b40290ac9c037c3336c1ff5b9b1_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168541633-8910d709-b337-4d7e-b073-aa37671baaf8.gif)  
+
+点を右クリック -> Delete Key で削除することもできます  
+
+![cac4bfd45e6315dfc54eb8c28852cbce_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168541346-0353dafe-888a-48c5-b6a0-37123a586eea.gif)  
+
+上記の動画のように、点をいじることで、直感的な設定が出来ます  
+しかし、この操作で細かい設定をするのは難しいので、今回は使いません  
+
+![スクリーンショット 2022-05-16 165202](https://user-images.githubusercontent.com/75156278/168545064-dd12c741-1a6a-45b2-8fb5-34df39120839.png)  
+
+0:00 の点を右クリック -> Right Tangent -> Linear で曲線を直線にします  
+
+![スクリーンショット 2022-05-16 165232](https://user-images.githubusercontent.com/75156278/168545937-028c3a7f-e932-4af9-a25d-670bdd91d803.png)  
+
+1:00 の点を右クリック -> Left Tangent -> Linear で曲線を直線にします  
+
+![a15e127990fb75dfeefe18a552a4d1ae](https://user-images.githubusercontent.com/75156278/168546123-709d0c14-8d23-4b94-b999-db0446d0fafd.png)  
+
+上記の画像のように直線になっているのを確認してください  
+残りの点も同じように直線にします  
+
+![スクリーンショット 2022-05-16 170202](https://user-images.githubusercontent.com/75156278/168546697-163e5ff5-b3ab-4737-97b8-f430f86bb763.png)  
+
+上記の画像のように、全て直線になっていれば大丈夫です  
+アニメーションを再生してみましょう  
+
+![lecture-meeting_-_01_Scene_-_Windows__Mac__Linux_-_Unity_2021_2_14f1_Personal__DX11__2022-05-16_16-56-13_Trim_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168546881-7224bf78-509f-4260-89d0-bfd5d29dd97c.gif)  
+
+一定の速度で移動していれば**完成**です！  
 
 
 
