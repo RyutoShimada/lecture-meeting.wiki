@@ -92,13 +92,13 @@ Animation ウィンドウに Position の項目が追加されたことを確認
 
 時間を**0:30**に設定し、**Position** の **x** を**5**に変更します  
 
-![lecture-meeting_-_01_Scene_-_Windows__Mac__Linux_-_Unity_2021_2_14f1_Personal__DX11__2022-05-16_15-04-27_Trim_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168530002-ea477e4f-4735-4d49-9525-e2f999d81d1c.gif)  
+<img src="https://user-images.githubusercontent.com/75156278/168530002-ea477e4f-4735-4d49-9525-e2f999d81d1c.gif" width="700" height="400">  
 
 Animationウィンドウの再生ボタンを左クリックして、上記のような動きになっているのを確認してください  
 現在のアニメーションは、「0:30 までに Position (5, 0, 0) に移動する」というアニメーションになっています  
 移動速度が速いと感じたら...  
 
-![c85a34f5560f897f1a52ad126601567b_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168531111-36cdba56-737c-4cc9-976c-79ea972e7a8d.gif)  
+<img src="https://user-images.githubusercontent.com/75156278/168531111-36cdba56-737c-4cc9-976c-79ea972e7a8d.gif" width="700" height="300">  
 
 次のアニメーションの指定時間を遅くしましょう  
 再生してみて良い感じになったら録画ボタンを左クリックして、アニメーションを保存します  
@@ -108,8 +108,7 @@ Animationウィンドウの再生ボタンを左クリックして、上記の�
 赤い四角の部分が青色になっているのを確認してください  
 
 ### 実行して、アニメーションを再生しよう  
-
-![lecture-meeting_-_01_Scene_-_Windows__Mac__Linux_-_Unity_2021_2_14f1_Personal__DX11__2022-05-16_15-27-21_Trim_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168533570-c8d20972-f8ab-4e3c-959b-6b39fdd563fc.gif)  
+<img src="https://user-images.githubusercontent.com/75156278/168533570-c8d20972-f8ab-4e3c-959b-6b39fdd563fc.gif" width="700" height="400">
 
 上記のように動いていれば、アニメーションを作ることに成功しました！  
 実行中に Animatorウィンドウを開いて、TestState の中に青色のバーが動いているのも確認してください  
@@ -130,7 +129,7 @@ Animationウィンドウの再生ボタンを左クリックして、上記の�
 
 ### 保存して再生すると...  
 
-![lecture-meeting_-_01_Scene_-_Windows__Mac__Linux_-_Unity_2021_2_14f1_Personal__DX11__2022-05-16_15-45-44_Trim_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168535468-7b94ea5f-35f1-499c-98bd-1ae5305101fb.gif)  
+<img src="https://user-images.githubusercontent.com/75156278/168535468-7b94ea5f-35f1-499c-98bd-1ae5305101fb.gif" width="700" height="400">
 
 どこかぎこちない気がしますね  
 中央に近づくときに若干減速しています  
@@ -149,19 +148,19 @@ Animationウィンドウの **Curves** を左クリックすると、曲線が�
 曲線の各所に点があるのを確認してください  
 この点が、先ほど設定した数値です  
 
-![ed611c532dfb38c5f5a140687f09ba20_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168541534-1b12a1b8-a6f7-4eba-88be-0cf98666f518.gif)  
+<img src="https://user-images.githubusercontent.com/75156278/168541534-1b12a1b8-a6f7-4eba-88be-0cf98666f518.gif" width="700" height="300">  
 
 好きなところで、ダブルクリックすると増やせます  
-
-![08c67b40290ac9c037c3336c1ff5b9b1_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168541633-8910d709-b337-4d7e-b073-aa37671baaf8.gif)  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/168541633-8910d709-b337-4d7e-b073-aa37671baaf8.gif" width="700" height="300">  
 
 点を右クリック -> Delete Key で削除することもできます  
-
-![cac4bfd45e6315dfc54eb8c28852cbce_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168541346-0353dafe-888a-48c5-b6a0-37123a586eea.gif)  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/168541346-0353dafe-888a-48c5-b6a0-37123a586eea.gif" width="700" height="300">  
 
 上記の動画のように、点をいじることで、直感的な設定が出来ます  
 しかし、この操作で細かい設定をするのは難しいので、今回は使いません  
-
+<br>
 ![スクリーンショット 2022-05-16 165202](https://user-images.githubusercontent.com/75156278/168545064-dd12c741-1a6a-45b2-8fb5-34df39120839.png)  
 
 0:00 の点を右クリック -> Right Tangent -> Linear で曲線を直線にします  
@@ -180,12 +179,12 @@ Animationウィンドウの **Curves** を左クリックすると、曲線が�
 上記の画像のように、全て直線になっていれば大丈夫です  
 アニメーションを再生してみましょう  
 
-![lecture-meeting_-_01_Scene_-_Windows__Mac__Linux_-_Unity_2021_2_14f1_Personal__DX11__2022-05-16_16-56-13_Trim_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168546881-7224bf78-509f-4260-89d0-bfd5d29dd97c.gif)  
+<img src="https://user-images.githubusercontent.com/75156278/168546881-7224bf78-509f-4260-89d0-bfd5d29dd97c.gif" width="700" height="400">  
 
 良い感じです！しかし、このまま実行すると1往復しただけで、アニメーションが止まってしまいます  
 ずっとアニメーションしてほしい時は、ループさせる必要があります  
 
-![sagashikata_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168574633-5cea1dc5-9648-401b-8366-663290a7d266.gif)  
+<img src="https://user-images.githubusercontent.com/75156278/168574633-5cea1dc5-9648-401b-8366-663290a7d266.gif" width="700" height="400">  
 
 上記の動画のように操作することで、使用しているアニメーションの場所を見つけることが出来ます  
 
@@ -193,7 +192,7 @@ Animationウィンドウの **Curves** を左クリックすると、曲線が�
 
 Inspector / Loop Time にチェックを入れます  
 
-![loop_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168575192-4eb37553-7b06-4cd6-a17a-2ae1f7fc053d.gif)  
+<img src="https://user-images.githubusercontent.com/75156278/168575192-4eb37553-7b06-4cd6-a17a-2ae1f7fc053d.gif" width="700" height="400">  
 
 実行して、Animatorウィンドウの TestState の青色のバーが繰り返して動いていれば**完成**です  
 
