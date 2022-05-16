@@ -120,7 +120,25 @@ Animation ウィンドウに Position の項目が追加されたことを確認
 
 ![lecture-meeting_-_01_Scene_-_Windows__Mac__Linux_-_Unity_2021_2_14f1_Personal__DX11__2022-05-16_15-04-27_Trim_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168530002-ea477e4f-4735-4d49-9525-e2f999d81d1c.gif)  
 
-Animationウィンドウの再生ボタンを押して、上記のような動きになっているのを確認してください  
+Animationウィンドウの再生ボタンを左クリックして、上記のような動きになっているのを確認してください  
+現在のアニメーションは、「0:30 までに Position (5, 0, 0) に移動する」というアニメーションになっています  
+移動速度が速いと感じたら...  
+
+![c85a34f5560f897f1a52ad126601567b_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168531111-36cdba56-737c-4cc9-976c-79ea972e7a8d.gif)  
+
+次のアニメーションの指定時間を遅くしましょう  
+再生してみて良い感じになったら録画ボタンを左クリックして、アニメーションを保存します  
+
+![スクリーンショット 2022-05-16 152600](https://user-images.githubusercontent.com/75156278/168533401-66cdab2b-8cd7-4a84-b89a-948a71a0a3f1.png)  
+
+赤い四角の部分が青色になっているのを確認してください  
+
+### 実行して、アニメーションを再生しよう  
+
+![lecture-meeting_-_01_Scene_-_Windows__Mac__Linux_-_Unity_2021_2_14f1_Personal__DX11__2022-05-16_15-27-21_Trim_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168533570-c8d20972-f8ab-4e3c-959b-6b39fdd563fc.gif)  
+
+上記のように動いていれば、アニメーションを作ることに成功しました！  
+実行中に Animatorウィンドウを開いて、TestState の中に青色のバーが動いているのも確認してください  
 
 2Dゲームでよくアニメーションさせるものは、以下の5つです  
 
