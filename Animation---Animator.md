@@ -27,36 +27,30 @@ Animator ウィンドウ内で右クリック -> Create State -> Empty
 <br>  
 <img src="https://user-images.githubusercontent.com/75156278/168583309-1e57ce86-bd49-4c3d-b0a6-4ee4158d19ca.png" width="600">  
 上記の画像のように、オレンジ色のものが表示されているのを確認する  
-これで AnimatorController の準備完了
-
+これで AnimatorController の準備完了  
+<br>
 ## 2. Animation
-![スクリーンショット (33)](https://user-images.githubusercontent.com/75156278/168418788-d56942c8-c037-457e-b010-d52644825ea7.png)  
+<img src="https://user-images.githubusercontent.com/75156278/168590659-930f3f60-dd0d-4511-994a-3f273cec7225.png" width="600">
 
 Project ウィンドウ内で、右クッリク -> Create -> Animation  
 名前をテキトーにつける  
-
-![スクリーンショット (34)](https://user-images.githubusercontent.com/75156278/168418829-03f3f2c9-db2b-426c-aebc-f2f9269c8b28.png)  
-
-ダブルクリックすると、Animationウィンドウが出てくるので、見やすい位置にドラッグ＆ドロップ  
+<br>
+ダブルクリックすると、Animationウィンドウが出てくるので、先ほどと同じようにドラッグ＆ドロップ  
 これで Animation の準備完了  
-
+<br>
 ## 3. Animatorコンポーネント
-
-![スクリーンショット (29)](https://user-images.githubusercontent.com/75156278/168418916-314ffe4c-28be-48ff-8d51-b31cdb19ebf3.png)  
+<img src="https://user-images.githubusercontent.com/75156278/168591222-c187f5f1-867b-487a-93eb-17b8ec40ba2d.png" width="400">
 
 テキトーな GameObject (EmptyはNG) に **Animator** コンポーネントをアタッチ  
-
-![スライド1](https://user-images.githubusercontent.com/75156278/168419273-f85f02e8-185d-4ac3-944d-20f6fe982ee2.PNG)  
-
 Animatorコンポーネントの **Controller** に先ほど作った AnimatorController をアサイン  
-これですべての準備が整いました  
-
+これで準備完了  
+<br>
 # 基本操作  
 ## 0. アニメーションを作る前に...
-![Animation](https://user-images.githubusercontent.com/75156278/168420306-07f711b4-7987-4273-9f11-ec3713ff8395.png)　　
+<img src="https://user-images.githubusercontent.com/75156278/168420306-07f711b4-7987-4273-9f11-ec3713ff8395.png" width="600">
 
 Animatorウィンドウ -> NewStateを選択 -> Motion に先ほど作成した Animation をアサイン  
-
+<br>
 ![スクリーンショット (37)](https://user-images.githubusercontent.com/75156278/168420128-af847d4e-ceeb-4635-b75a-9ed58a5c8ccf.png)  
 
 ついでに、 Animation State の名前を変更しておきましょう ( 今回は TestState にします )  
