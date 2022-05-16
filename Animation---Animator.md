@@ -1,4 +1,4 @@
-## Animation / Animator を使ってできること  
+# Animation / Animator を使ってできること  
 ### こんなことが出来るよ
 
 ![animation01_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168296579-54496cac-b1be-4fd7-8c26-be565dd57453.gif)  
@@ -18,8 +18,8 @@
 ※プログラミングと組み合わせると、さらに幅広いことが出来る
 
 
-## 準備
-### 1. AnimatorController を作成  
+# 準備
+## 1. AnimatorController を作成  
 
 ![animator_controller](https://user-images.githubusercontent.com/75156278/168417158-009a049c-4308-4f6e-8c71-6679174e18da.png)  
 
@@ -43,7 +43,7 @@ Animator ウィンドウ内で右クリック -> Create State -> Empty
 上記の画像のように、オレンジ色のものが表示されているのを確認する  
 これで AnimatorController の準備完了  
 
-### 2. Animation を作成  
+## 2. Animation を作成  
 
 ![スクリーンショット (33)](https://user-images.githubusercontent.com/75156278/168418788-d56942c8-c037-457e-b010-d52644825ea7.png)  
 
@@ -55,7 +55,7 @@ Project ウィンドウ内で、右クッリク -> Create -> Animation
 ダブルクリックすると、Animationウィンドウが出てくるので、見やすい位置にドラッグ＆ドロップ  
 これで Animation の準備完了  
 
-### 3. コンポーネントを設定  
+## 3. コンポーネントを設定  
 
 ![スクリーンショット (29)](https://user-images.githubusercontent.com/75156278/168418916-314ffe4c-28be-48ff-8d51-b31cdb19ebf3.png)  
 
@@ -66,7 +66,8 @@ Project ウィンドウ内で、右クッリク -> Create -> Animation
 Animatorコンポーネントの **Controller** に先ほど作った AnimatorController をアサイン  
 これですべての準備が整いました  
 
-## 基本操作  
+# 基本操作  
+## 0. アニメーションを作る前に...
 ![Animation](https://user-images.githubusercontent.com/75156278/168420306-07f711b4-7987-4273-9f11-ec3713ff8395.png)　　
 
 Animatorウィンドウ -> NewStateを選択 -> Motion に先ほど作成した Animation をアサイン  
@@ -79,7 +80,7 @@ Animatorウィンドウ -> NewStateを選択 -> Motion に先ほど作成した 
 
 次に、Animator コンポーネントをアタッチした **GameObject を選択した状態**で、Animationウィンドウを開く  
 
-### ここからアニメーションを作っていきます  
+## 1. アニメーションの作成  
 
 ![4381bcad43a45ac6e5f02fcd43c1b4c2](https://user-images.githubusercontent.com/75156278/168421459-bcdc7dcb-c2b9-4f0e-b71c-2d02eb9c5490.png)  
 
@@ -210,7 +211,9 @@ Animationウィンドウの **Curves** を左クリックすると、曲線が�
 
 一定の速度で移動していれば**完成**です！  
 
+## 2. 複数のアニメーションを操作する
 
+## 3. 実践
 
 2Dゲームでよくアニメーションさせるものは、以下の5つです  
 
@@ -220,7 +223,7 @@ Animationウィンドウの **Curves** を左クリックすると、曲線が�
 ### ・ Sprite
 ### ・ Color
 
-## 実践
+## 応用
 1. [AssetStore](https://assetstore.unity.com/packages/2d/characters/bandits-pixel-art-104130#description) でアセットをダウンロード
 
 2. UnityHub にログインしているメールアドレスで、AssetStore にログイン又は新規登録
