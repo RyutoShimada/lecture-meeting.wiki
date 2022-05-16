@@ -211,7 +211,20 @@ Animationウィンドウの **Curves** を左クリックすると、曲線が�
 
 ![lecture-meeting_-_01_Scene_-_Windows__Mac__Linux_-_Unity_2021_2_14f1_Personal__DX11__2022-05-16_16-56-13_Trim_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168546881-7224bf78-509f-4260-89d0-bfd5d29dd97c.gif)  
 
-一定の速度で移動していれば**完成**です！  
+良い感じです！しかし、このまま実行すると1往復しただけで、アニメーションが止まってしまいます  
+ずっとアニメーションしてほしい時は、ループさせる必要があります  
+
+![sagashikata_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168574633-5cea1dc5-9648-401b-8366-663290a7d266.gif)  
+
+上記の動画のように操作することで、使用しているアニメーションの場所を見つけることが出来ます  
+
+![スクリーンショット 2022-05-16 192340](https://user-images.githubusercontent.com/75156278/168574995-9a1b3eb6-06a9-43ba-a9f1-4c01000c8cb1.png)  
+
+Inspector / Loop Time にチェックを入れます  
+
+![loop_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168575192-4eb37553-7b06-4cd6-a17a-2ae1f7fc053d.gif)  
+
+実行して、Animatorウィンドウの TestState の青色のバーが繰り返して動いていれば**完成**です  
 
 ## 2. 複数のアニメーションを操作する
 
