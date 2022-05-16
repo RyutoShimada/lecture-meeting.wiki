@@ -47,14 +47,14 @@ Animatorコンポーネントの **Controller** に先ほど作った AnimatorCo
 <br>
 # 基本操作  
 ## 0. アニメーションを作る前に...
-<img src="https://user-images.githubusercontent.com/75156278/168420306-07f711b4-7987-4273-9f11-ec3713ff8395.png" width="600">
+<img src="https://user-images.githubusercontent.com/75156278/168420306-07f711b4-7987-4273-9f11-ec3713ff8395.png" width="700">
 
 Animatorウィンドウ -> NewStateを選択 -> Motion に先ほど作成した Animation をアサイン  
 <br>
-![スクリーンショット (37)](https://user-images.githubusercontent.com/75156278/168420128-af847d4e-ceeb-4635-b75a-9ed58a5c8ccf.png)  
+<img src="https://user-images.githubusercontent.com/75156278/168592804-5fa8b499-c53b-4766-b53c-c1c523be4b35.png" width="700">
 
 ついでに、 Animation State の名前を変更しておきましょう ( 今回は TestState にします )  
-
+<br>
 ![スクリーンショット (38)](https://user-images.githubusercontent.com/75156278/168420210-df3cf041-dde1-440e-b184-a0288c9cc682.png)  
 
 次に、Animator コンポーネントをアタッチした **GameObject を選択した状態**で、Animationウィンドウを開く  
