@@ -1,8 +1,8 @@
 [Test](https://github.com/RyutoShimada/lecture-meeting/raw/master/Test.unitypackage)  
 # Animation / Animator を使ってできること
 ### こんなことが出来るよ
-<img src="https://user-images.githubusercontent.com/75156278/168296579-54496cac-b1be-4fd7-8c26-be565dd57453.gif" width="500" height="300">　
-<img src="https://user-images.githubusercontent.com/75156278/168297547-85f6c26d-fafc-43c0-8488-e57c32d6d6fb.gif" width="500" height="300">  
+<img src="https://user-images.githubusercontent.com/75156278/168296579-54496cac-b1be-4fd7-8c26-be565dd57453.gif" width="400" height="250">　
+<img src="https://user-images.githubusercontent.com/75156278/168297547-85f6c26d-fafc-43c0-8488-e57c32d6d6fb.gif" width="400" height="250">  
 **position** をアニメーションさせることで、移動させることができる。
 　　**scale** と **color** をアニメーションさせるとこんな感じ。  
 <br>
