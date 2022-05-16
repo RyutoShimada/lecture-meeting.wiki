@@ -87,7 +87,7 @@ Animatorウィンドウ -> NewStateを選択 -> Motion に先ほど作成した 
 
 ![スクリーンショット (41)](https://user-images.githubusercontent.com/75156278/168421490-6f9eb4b0-2595-4847-9d26-e7d564bbd110.png)  
 
-Inspector -> Transform -> Position -> 右クリック -> Add Key を選択  
+Inspector / Transform / Position -> 右クリック -> Add Key を選択  
 
 ![スクリーンショット (42)](https://user-images.githubusercontent.com/75156278/168421529-e42ca75a-fbad-45f1-becc-8d0a5997342d.png)  
 
