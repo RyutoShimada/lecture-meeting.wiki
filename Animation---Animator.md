@@ -8,7 +8,7 @@
 <img src="https://user-images.githubusercontent.com/75156278/168297566-0d0e2bd6-5fb3-4cf6-a765-2bae9eb987c0.gif" width="400" height="250">　
 <img src="https://user-images.githubusercontent.com/75156278/168297595-39fc0a93-7468-425b-ad7a-0af68a0d1b61.gif" width="400" height="250">  
 スライムっぽい動きをさせたり、
-ダメージを受けたような動きをさせたりできる。  
+ダメージを受けたような動きをさせたりできる  
 <br>
 **これらはプログラミングを一切書かないで出来る！**  
 ※プログラミングと組み合わせると、さらに幅広いことが出来る  
@@ -20,13 +20,13 @@
 Project ウィンドウ内で、右クリック -> Create -> Animator Controller  
 <br>  
 <img src="https://user-images.githubusercontent.com/75156278/168579788-8b30822d-e42b-4496-a0aa-66d2de639f14.gif" width="600">  
-作成した AnimatorController をダブルクリックすると、Animator ウィンドウが開くので、見やすい位置にドラッグ＆ドロップする  
+作成した AnimatorController をダブルクリックすると、Animator ウィンドウが開くので、<br>見やすい位置にドラッグ＆ドロップする  
 <br>  
 <img src="https://user-images.githubusercontent.com/75156278/168581001-0025670b-1fc3-4db3-b60b-cd9be3dde9fd.png" width="600">  
 Animator ウィンドウ内で右クリック -> Create State -> Empty  
 <br>  
 <img src="https://user-images.githubusercontent.com/75156278/168583309-1e57ce86-bd49-4c3d-b0a6-4ee4158d19ca.png" width="600">  
-上記の画像のように、オレンジ色のものが表示されているのを確認する
+上記の画像のように、オレンジ色のものが表示されているのを確認する  
 これで AnimatorController の準備完了
 
 ## 2. Animation
