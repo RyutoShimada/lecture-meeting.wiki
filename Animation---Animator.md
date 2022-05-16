@@ -19,7 +19,7 @@
 
 
 # 準備
-## 1. AnimatorController を作成  
+## 1. AnimatorController
 
 ![animator_controller](https://user-images.githubusercontent.com/75156278/168417158-009a049c-4308-4f6e-8c71-6679174e18da.png)  
 
@@ -43,7 +43,7 @@ Animator ウィンドウ内で右クリック -> Create State -> Empty
 上記の画像のように、オレンジ色のものが表示されているのを確認する  
 これで AnimatorController の準備完了  
 
-## 2. Animation を作成  
+## 2. Animation
 
 ![スクリーンショット (33)](https://user-images.githubusercontent.com/75156278/168418788-d56942c8-c037-457e-b010-d52644825ea7.png)  
 
@@ -55,7 +55,7 @@ Project ウィンドウ内で、右クッリク -> Create -> Animation
 ダブルクリックすると、Animationウィンドウが出てくるので、見やすい位置にドラッグ＆ドロップ  
 これで Animation の準備完了  
 
-## 3. コンポーネントを設定  
+## 3. コンポーネント
 
 ![スクリーンショット (29)](https://user-images.githubusercontent.com/75156278/168418916-314ffe4c-28be-48ff-8d51-b31cdb19ebf3.png)  
 
