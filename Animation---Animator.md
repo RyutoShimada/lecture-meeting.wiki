@@ -112,7 +112,15 @@ Animation ウィンドウに Position の項目が追加されたことを確認
 
 状況に応じてやり方を変えてみてください  
 
+### アニメーションさせていく  
 
+![スクリーンショット (46)](https://user-images.githubusercontent.com/75156278/168529783-1f3bfcaa-ed08-4a47-9afb-02fa2286eb00.png)  
+
+時間を**0:30**に設定し、**Position** の **x** を**5**に変更します  
+
+![lecture-meeting_-_01_Scene_-_Windows__Mac__Linux_-_Unity_2021_2_14f1_Personal__DX11__2022-05-16_15-04-27_Trim_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168530002-ea477e4f-4735-4d49-9525-e2f999d81d1c.gif)  
+
+Animationウィンドウの再生ボタンを押して、上記のような動きになっているのを確認してください  
 
 2Dゲームでよくアニメーションさせるものは、以下の5つです  
 
