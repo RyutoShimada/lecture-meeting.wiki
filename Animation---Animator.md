@@ -188,7 +188,7 @@ Animationウィンドウの **Curves** を左クリックすると、曲線が�
 
 上記の動画のように操作することで、使用しているアニメーションの場所を見つけることが出来ます  
 
-![スクリーンショット 2022-05-16 192340](https://user-images.githubusercontent.com/75156278/168574995-9a1b3eb6-06a9-43ba-a9f1-4c01000c8cb1.png)  
+![168574995-9a1b3eb6-06a9-43ba-a9f1-4c01000c8cb1](https://user-images.githubusercontent.com/75156278/168601780-4ae39b26-ff51-4754-b9cf-f89653c2498d.png)  
 
 Inspector / Loop Time にチェックを入れます  
 
