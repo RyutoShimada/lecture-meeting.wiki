@@ -55,7 +55,7 @@ Project ウィンドウ内で、右クッリク -> Create -> Animation
 ダブルクリックすると、Animationウィンドウが出てくるので、見やすい位置にドラッグ＆ドロップ  
 これで Animation の準備完了  
 
-## 3. コンポーネント
+## 3. Animatorコンポーネント
 
 ![スクリーンショット (29)](https://user-images.githubusercontent.com/75156278/168418916-314ffe4c-28be-48ff-8d51-b31cdb19ebf3.png)  
 
