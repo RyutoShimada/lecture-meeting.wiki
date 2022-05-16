@@ -51,42 +51,36 @@ Animatorコンポーネントの **Controller** に先ほど作った AnimatorCo
 
 Animatorウィンドウ -> NewStateを選択 -> Motion に先ほど作成した Animation をアサイン  
 <br>
-<img src="https://user-images.githubusercontent.com/75156278/168592804-5fa8b499-c53b-4766-b53c-c1c523be4b35.png" width="700">
-
+<img src="https://user-images.githubusercontent.com/75156278/168592804-5fa8b499-c53b-4766-b53c-c1c523be4b35.png" width="700">  
 ついでに、 Animation State の名前を変更しておきましょう ( 今回は TestState にします )  
 <br>
-![スクリーンショット (38)](https://user-images.githubusercontent.com/75156278/168420210-df3cf041-dde1-440e-b184-a0288c9cc682.png)  
-
+<img src="https://user-images.githubusercontent.com/75156278/168593387-5eecfcb2-9df3-498b-9387-186cd9fb555a.png" width="800">  
 次に、Animator コンポーネントをアタッチした **GameObject を選択した状態**で、Animationウィンドウを開く  
-
-## 1. アニメーションの作成  
-
-![4381bcad43a45ac6e5f02fcd43c1b4c2](https://user-images.githubusercontent.com/75156278/168421459-bcdc7dcb-c2b9-4f0e-b71c-2d02eb9c5490.png)  
+<br>
+## 1. アニメーションの作成
+<img src="https://user-images.githubusercontent.com/75156278/168421459-bcdc7dcb-c2b9-4f0e-b71c-2d02eb9c5490.png" width="1200" height="300">
 
 録画マークを左クリックして、赤く変化するのを確認してください  
-
-![スクリーンショット (41)](https://user-images.githubusercontent.com/75156278/168421490-6f9eb4b0-2595-4847-9d26-e7d564bbd110.png)  
-
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/168594759-9b3af727-9619-4ab3-9351-1587bc11d0c1.png" width="400">  
 Inspector / Transform / Position -> 右クリック -> Add Key を選択  
-
-![スクリーンショット (42)](https://user-images.githubusercontent.com/75156278/168421529-e42ca75a-fbad-45f1-becc-8d0a5997342d.png)  
-
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/168595159-9fd57e44-de42-4ed7-86dd-b30fae7c076f.png" width="500">  
 Animation ウィンドウに Position の項目が追加されたことを確認してください  
-
-![スクリーンショット (43)](https://user-images.githubusercontent.com/75156278/168421587-3ff08a32-6774-448c-83f1-8c7ea062602e.png)  
-
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/168595599-5c26217c-82c0-4d26-8058-4d35761fde9f.png" width="500">  
 白いスクロールバーを移動させて、次の Position を設定していきます  
+<br>
 **移動方法は3つ**あります  
-
-![976980673d8b6a8196ad35678eac7c80_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168527403-b47a91a8-1935-418d-8d8e-d0a661fea7fb.gif)  
-
-1. 左上の小さい四角の中の数値を変更する  
-
-![b10926f760d7d803773cb5bd44a3e78f_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168527380-32869a15-292f-4a4a-b3c0-30e2ae05982e.gif)  
+<br>
+　<img src="https://user-images.githubusercontent.com/75156278/168527403-b47a91a8-1935-418d-8d8e-d0a661fea7fb.gif" width="450" height="250">
+1. 左上の小さい四角の中の数値を変更する
+<br>
+　<img src="https://user-images.githubusercontent.com/75156278/168527380-32869a15-292f-4a4a-b3c0-30e2ae05982e.gif" width="450" height="250">  
 
 2. 時間が表示されている範囲を左クリックして変更する  
-
-![AnimationScrollBar_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168421740-d1c29bdd-1255-40f6-b73c-fe9c935d92af.gif)  
+<br>
+　<img src="https://user-images.githubusercontent.com/75156278/168421740-d1c29bdd-1255-40f6-b73c-fe9c935d92af.gif" width="450" height="250">  
 
 3. スクロールバーを長押ししながら移動させる <- よく使ってる  
 
