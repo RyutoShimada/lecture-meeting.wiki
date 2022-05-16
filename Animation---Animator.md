@@ -2,13 +2,11 @@
 # Animation / Animator を使ってできること
 ### こんなことが出来るよ
 <img src="https://user-images.githubusercontent.com/75156278/168296579-54496cac-b1be-4fd7-8c26-be565dd57453.gif" width="400" height="250">　
-<img src="https://user-images.githubusercontent.com/75156278/168297547-85f6c26d-fafc-43c0-8488-e57c32d6d6fb.gif" width="400" height="250">  
-**position** をアニメーションさせることで、移動させることができる。
-　　**scale** と **color** をアニメーションさせるとこんな感じ。  
+<img src="https://user-images.githubusercontent.com/75156278/168297547-85f6c26d-fafc-43c0-8488-e57c32d6d6fb.gif" width="400" height="250">
 <br>
 ### これらを組み合わせると...
-<img src="https://user-images.githubusercontent.com/75156278/168297566-0d0e2bd6-5fb3-4cf6-a765-2bae9eb987c0.gif" width="500">　
-<img src="https://user-images.githubusercontent.com/75156278/168297595-39fc0a93-7468-425b-ad7a-0af68a0d1b61.gif" width="500">  
+<img src="https://user-images.githubusercontent.com/75156278/168297566-0d0e2bd6-5fb3-4cf6-a765-2bae9eb987c0.gif" width="400" height="250">　
+<img src="https://user-images.githubusercontent.com/75156278/168297595-39fc0a93-7468-425b-ad7a-0af68a0d1b61.gif" width="400" height="250">  
 スライムっぽい動きをさせたり、
 ダメージを受けたような動きをさせたりできる。  
 <br>
