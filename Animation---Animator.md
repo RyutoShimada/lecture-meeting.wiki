@@ -140,6 +140,38 @@ Animationウィンドウの再生ボタンを左クリックして、上記の�
 上記のように動いていれば、アニメーションを作ることに成功しました！  
 実行中に Animatorウィンドウを開いて、TestState の中に青色のバーが動いているのも確認してください  
 
+### 往復するアニメーションを作る  
+
+下記のようにアニメーションを作成してください  
+
+・0:00 / x /  0  
+・1:00 / x /  5  
+・2:00 / x /  0  
+・3:00 / x / -5  
+・4:00 / x /  0  
+
+![スクリーンショット 2022-05-16 154511](https://user-images.githubusercontent.com/75156278/168535236-512a92d2-157a-4e88-b226-3f655fd29354.png)  
+
+上記の画像のように出来ていれば大丈夫です  
+
+### 保存して再生すると...  
+
+![lecture-meeting_-_01_Scene_-_Windows__Mac__Linux_-_Unity_2021_2_14f1_Personal__DX11__2022-05-16_15-45-44_Trim_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/168535468-7b94ea5f-35f1-499c-98bd-1ae5305101fb.gif)  
+
+どこかぎこちない気がしますね  
+中央に近づくときに若干減速しています  
+もっとスムーズに一定の速さで往復してほしいので、修正します  
+
+![スクリーンショット 2022-05-16 160510](https://user-images.githubusercontent.com/75156278/168537502-400aeee0-85b0-445a-aa48-172e528d0e4e.png)  
+
+Animationウィンドウの **Curves** を左クリックすると、曲線が描かれた画面に切り替わります  
+
+![スクリーンショット 2022-05-16 161232](https://user-images.githubusercontent.com/75156278/168538501-55f0d91a-95b6-40c9-aa7b-74dc2ff80dd9.png)  
+
+このままだと編集しにくいので、Position の左にある▼を左クリックし、Psition.x を左クリックすると、赤い曲線のみ表示されます  
+
+
+
 2Dゲームでよくアニメーションさせるものは、以下の5つです  
 
 ### ・ Position
