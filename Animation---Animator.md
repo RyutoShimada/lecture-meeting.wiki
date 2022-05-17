@@ -1,4 +1,3 @@
-[Test](https://github.com/RyutoShimada/lecture-meeting/raw/master/Test.unitypackage)  
 # Animation / Animator を使ってできること
 ### こんなことが出来るよ
 <img src="https://user-images.githubusercontent.com/75156278/168296579-54496cac-b1be-4fd7-8c26-be565dd57453.gif" width="400" height="250">　
@@ -197,6 +196,7 @@ Inspector / Loop Time にチェックを入れます
 実行して、Animatorウィンドウの TestState の青色のバーが繰り返して動いていれば**完成**です  
 
 ## 2. 複数のアニメーションを操作する
+[UnityPackage](https://github.com/RyutoShimada/lecture-meeting/raw/master/UnityPackages/AnimationTest.unitypackage) こちらをダウンロードしてインポート  
 
 ## 3. 実践
 
