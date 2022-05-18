@@ -196,11 +196,21 @@ Inspector / Loop Time にチェックを入れます
 実行して、Animatorウィンドウの TestState の青色のバーが繰り返して動いていれば**完成**です  
 
 ## 2. 複数のアニメーションを操作する
-[UnityPackage](https://github.com/RyutoShimada/lecture-meeting/raw/master/UnityPackages/AnimationTest.unitypackage) をダウンロードしてインポート  
+[AnimationState.unitypackage](https://github.com/RyutoShimada/lecture-meeting/raw/master/UnityPackages/AnimationState.unitypackage) をダウンロードしてインポート  
+TestScene を開いてください  
+### Transition の作成
+AnimationState を4つ作成して、1, 2, 3, 4 とそれぞれに名前を付ける  
 <br>
-![スクリーンショット 2022-05-18 151918](https://user-images.githubusercontent.com/75156278/168970764-3f254ed9-f414-4e51-98b6-756b9c34324f.png)
+<img src="https://user-images.githubusercontent.com/75156278/168972347-2cb63604-6607-4fdd-9838-0180f877cf1d.gif" width="700" height="300">  
+ちなみに、**Ctrl + D** で複製（デュプリケート）できる  
+<br>
+![スクリーンショット 2022-05-18 153941](https://user-images.githubusercontent.com/75156278/168974924-a06e2952-61b2-472d-a6e2-4aa3f7933329.png)  
+こんな感じになってれば大丈夫です  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/168975078-516a1b36-c8a4-4c1d-b6ae-6878460bb721.gif" width="600" height="300">  
+右クリック -> Make Transition -> 次の State を左クリック 最後は 4->0  
 
-Animatorウィンドウ -> 0ステート -> Inspector -> Motion に MoveRight をアサイン  
+
 
 
 ## 3. 実践
