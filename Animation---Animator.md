@@ -262,7 +262,9 @@ Transition -> Inspector -> 赤い枠に注目してください
 <img src="https://user-images.githubusercontent.com/75156278/168999533-3d8b692d-6ab3-4073-aeee-8135ce12f624.gif" width="500" height="300">  
 この動作を全ての Transition で行ってください  
 <br>
- 
+<img src="https://user-images.githubusercontent.com/75156278/169000770-a868242a-d258-413d-8f3a-7a25fd027660.gif" width="500" height="300">  
+これでちゃんとアニメーションするようになりました！  
+### プログラミングと組み合わせる
 
 
 ## 3. 実践
