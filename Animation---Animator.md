@@ -201,7 +201,7 @@ TestScene を開いてください
 ### Transition の作成
 AnimationState を4つ作成  
 <br>
-<img src="https://user-images.githubusercontent.com/75156278/168994039-d84f996c-04a8-4f9f-a84c-70cb5bcf22dd.gif" width="600" height="300">  
+<img src="https://user-images.githubusercontent.com/75156278/168994039-d84f996c-04a8-4f9f-a84c-70cb5bcf22dd.gif" width="500" height="300">  
 ちなみに、**Ctrl + D** で複製（デュプリケート）できる  
 <br>
 新規作成した State にアニメーションをアサインしていく  
@@ -245,9 +245,25 @@ Position.x は 0に設定されているので、0に向かってアニメーシ
 ![スクリーンショット 2022-05-18 165237](https://user-images.githubusercontent.com/75156278/168992059-789b2169-da9d-41ac-bb08-f88bfa797ccb.png)  
 Square(GameObject) -> Inspector -> Animator -> Apply Root Motion にチェックを入れる  
 <br>
-
-
+<img src="https://user-images.githubusercontent.com/75156278/168995700-9fb71392-50ff-401a-9f55-d28a95f66fde.gif" width="600" height="350">  
+変な動きはしなくなったけど、今度はどんどん向きが変わっていってしまっています  
 ### 2.アニメーションの遷移
+思った通りにアニメーションしていないときは、ステートマシンで AnimationState の動きを見てみましょう  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/168997434-4264b754-410e-4ca7-b883-376e718eb5f0.gif" width="500" height="300">  
+青色のバーが終わる前に、次の青色のバーが動き始めていますね  
+つまり、前のアニメーションが終了する前に、次のアニメーションが再生されてしまっている状態です  
+<br>
+![スクリーンショット 2022-05-18 174405](https://user-images.githubusercontent.com/75156278/168998201-837c69a2-58d6-461e-8421-ca74ed2f6bb0.png)  
+Transition -> Inspector -> 赤い枠に注目してください  
+これは、前後の2つのアニメーションをどのように遷移させるかを設定する項目です  
+2Dではほとんど使わないので、前のアニメーションが終わってから、次のアニメーションを再生するようにしましょう  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/168999533-3d8b692d-6ab3-4073-aeee-8135ce12f624.gif" width="500" height="300">  
+この動作を全ての Transition で行ってください  
+<br>
+ 
+
 
 ## 3. 実践
 
