@@ -45,7 +45,7 @@ Animatorコンポーネントの **Controller** に先ほど作った AnimatorCo
 これで準備完了  
 <br>
 # 基本操作  
-## 0. アニメーションを作る前に...
+## 1. アニメーションを作る前に...
 <img src="https://user-images.githubusercontent.com/75156278/168420306-07f711b4-7987-4273-9f11-ec3713ff8395.png" width="700">
 
 Animatorウィンドウ -> NewStateを選択 -> Motion に先ほど作成した Animation をアサイン  
@@ -56,7 +56,7 @@ Animatorウィンドウ -> NewStateを選択 -> Motion に先ほど作成した 
 <img src="https://user-images.githubusercontent.com/75156278/168593387-5eecfcb2-9df3-498b-9387-186cd9fb555a.png" width="800">  
 次に、Animator コンポーネントをアタッチした **GameObject を選択した状態**で、Animationウィンドウを開く  
 <br>
-## 1. アニメーションの作成
+## 2. アニメーションの作成
 <img src="https://user-images.githubusercontent.com/75156278/168421459-bcdc7dcb-c2b9-4f0e-b71c-2d02eb9c5490.png" width="1200" height="300">
 
 録画マークを左クリックして、赤く変化するのを確認してください  
@@ -195,7 +195,7 @@ Inspector / Loop Time にチェックを入れます
 
 実行して、Animatorウィンドウの TestState の青色のバーが繰り返して動いていれば**完成**です  
 
-## 2. 複数のアニメーションを操作する
+## 3. 複数のアニメーションを操作する
 [AnimationState.unitypackage](https://github.com/RyutoShimada/lecture-meeting/raw/master/UnityPackages/AnimationState.unitypackage) をダウンロードしてインポート  
 TestScene を開いてください  
 ### Transition の作成
@@ -264,11 +264,11 @@ Transition -> Inspector -> 赤い枠に注目してください
 <br>
 <img src="https://user-images.githubusercontent.com/75156278/169000770-a868242a-d258-413d-8f3a-7a25fd027660.gif" width="700" height="500">  
 これでちゃんとアニメーションするようになりました！  
-## 3.応用
+# 応用
 せっかくなので、軽くプログラミングと組み合わせてみましょう  
 
 
-## 4. 実践
+# 実践
 
 2Dゲームでよくアニメーションさせるものは、以下の5つです  
 
