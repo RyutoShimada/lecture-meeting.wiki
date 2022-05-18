@@ -216,10 +216,33 @@ Animationsフォルダから MoveRight 以外の Animation をそれぞれアサ
 ![スクリーンショット 2022-05-18 163126](https://user-images.githubusercontent.com/75156278/168982829-bd80b1a1-1581-4e74-bcd9-1c92a09a3f20.png)  
 こんな感じになってれば大丈夫です  
 <br>
+### アニメーションを再生していく
+想定だと...  
+1. 右へ移動  
+2. 赤色  
+3. 円形  
+4. 左へ移動  
+5. 回転  
+<br>
+これが繰り返される  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/168987029-5fa2dc18-d768-4ace-9f4d-be9731782c85.gif" width="600" height="350">  
+
+こうなるはずだけど...  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/168987324-ae041d28-eaf7-4798-b880-acfc4916ae3c.gif" width="600" height="350">  
+このように変な動きになっていると思います  
+<br>
+勝手に中央に移動しているのはおかしいですね  
+これには2つの原因があります  
+### 1.Root Motion
+Position をアニメーションさせる時は、Root Motion に気を付ける必要があります  
+ChangeColorRedAnimation、ChangeImageAnimation、RotateAnimation に注目してください  
+それぞれの Animation で、Position はアニメーションされていませんが、Position.x は 0 に設定されているので、
+<br>
 
 
-
-
+### 2.アニメーションの遷移
 
 ## 3. 実践
 
