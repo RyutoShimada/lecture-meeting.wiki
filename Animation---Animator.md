@@ -235,7 +235,7 @@ Animationsフォルダから MoveRight 以外の Animation をそれぞれアサ
 <br>
 勝手に中央に移動しているのはおかしいですね  
 これには2つの原因があります  
-### 1.Root Motion
+### ・Root Motion
 Position をアニメーションさせる時は、Root Motion に気を付ける必要があります  
 ChangeColorRedAnimation、ChangeImageAnimation、RotateAnimation に注目してください  
 それぞれの Animation で、Position はアニメーションされていませんが、
@@ -247,7 +247,7 @@ Square(GameObject) -> Inspector -> Animator -> Apply Root Motion にチェック
 <br>
 <img src="https://user-images.githubusercontent.com/75156278/168995700-9fb71392-50ff-401a-9f55-d28a95f66fde.gif" width="600" height="350">  
 変な動きはしなくなったけど、今度はどんどん向きが変わっていってしまっています  
-### 2.アニメーションの遷移
+### ・アニメーションの遷移
 思った通りにアニメーションしていないときは、ステートマシンで AnimationState の動きを見てみましょう  
 <br>
 <img src="https://user-images.githubusercontent.com/75156278/168997434-4264b754-410e-4ca7-b883-376e718eb5f0.gif" width="500" height="300">  
