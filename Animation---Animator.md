@@ -199,13 +199,15 @@ Inspector / Loop Time にチェックを入れます
 [AnimationState.unitypackage](https://github.com/RyutoShimada/lecture-meeting/raw/master/UnityPackages/AnimationState.unitypackage) をダウンロードしてインポート  
 TestScene を開いてください  
 ### Transition の作成
-AnimationState を4つ作成して、1, 2, 3, 4 とそれぞれに名前を付ける  
+AnimationState を4つ作成  
 <br>
-<img src="https://user-images.githubusercontent.com/75156278/168972347-2cb63604-6607-4fdd-9838-0180f877cf1d.gif" width="700" height="300">  
+<img src="https://user-images.githubusercontent.com/75156278/168972347-2cb63604-6607-4fdd-9838-0180f877cf1d.gif" width="600" height="300">  
 ちなみに、**Ctrl + D** で複製（デュプリケート）できる  
 <br>
-![スクリーンショット 2022-05-18 153941](https://user-images.githubusercontent.com/75156278/168974924-a06e2952-61b2-472d-a6e2-4aa3f7933329.png)  
-こんな感じになってれば大丈夫です  
+新規作成した State にアニメーションをアサインしていく  
+<br>
+![スクリーンショット 2022-05-18 162542](https://user-images.githubusercontent.com/75156278/168981830-c2a6f7f4-098b-4baa-95a2-31594f9ccfed.png)  
+Animationsフォルダから MoveRight 以外の Animation をそれぞれアサインし、State にアサインした Animation の名前を付ける   
 <br>
 <img src="https://user-images.githubusercontent.com/75156278/168975078-516a1b36-c8a4-4c1d-b6ae-6878460bb721.gif" width="600" height="300">  
 右クリック -> Make Transition -> 次の State を左クリック 最後は 4->0  
