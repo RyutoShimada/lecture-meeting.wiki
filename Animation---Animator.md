@@ -209,8 +209,14 @@ AnimationState を4つ作成
 ![スクリーンショット 2022-05-18 162542](https://user-images.githubusercontent.com/75156278/168981830-c2a6f7f4-098b-4baa-95a2-31594f9ccfed.png)  
 Animationsフォルダから MoveRight 以外の Animation をそれぞれアサインし、State にアサインした Animation の名前を付ける   
 <br>
-<img src="https://user-images.githubusercontent.com/75156278/168975078-516a1b36-c8a4-4c1d-b6ae-6878460bb721.gif" width="600" height="300">  
-右クリック -> Make Transition -> 次の State を左クリック 最後は 4->0  
+<img src="https://user-images.githubusercontent.com/75156278/168982496-e5826e59-b348-4bb5-bbeb-7fd3b09e7c6e.gif" width="550" height="350">  
+右クリック -> Make Transition -> 次の State を左クリックで Transition を作成  
+最後は Rotate -> MoveRight  
+<br>
+![スクリーンショット 2022-05-18 163126](https://user-images.githubusercontent.com/75156278/168982829-bd80b1a1-1581-4e74-bcd9-1c92a09a3f20.png)  
+こんな感じになってれば大丈夫です  
+<br>
+
 
 
 
