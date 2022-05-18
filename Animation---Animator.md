@@ -201,7 +201,7 @@ TestScene を開いてください
 ### Transition の作成
 AnimationState を4つ作成  
 <br>
-<img src="https://user-images.githubusercontent.com/75156278/168972347-2cb63604-6607-4fdd-9838-0180f877cf1d.gif" width="600" height="300">  
+<img src="https://user-images.githubusercontent.com/75156278/168994039-d84f996c-04a8-4f9f-a84c-70cb5bcf22dd.gif" width="600" height="300">  
 ちなみに、**Ctrl + D** で複製（デュプリケート）できる  
 <br>
 新規作成した State にアニメーションをアサインしていく  
