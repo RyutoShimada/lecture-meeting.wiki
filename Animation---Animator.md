@@ -264,10 +264,11 @@ Transition -> Inspector -> 赤い枠に注目してください
 <br>
 <img src="https://user-images.githubusercontent.com/75156278/169000770-a868242a-d258-413d-8f3a-7a25fd027660.gif" width="700" height="500">  
 これでちゃんとアニメーションするようになりました！  
-### プログラミングと組み合わせる
+## 3.応用
+せっかくなので、軽くプログラミングと組み合わせてみましょう  
 
 
-## 3. 実践
+## 4. 実践
 
 2Dゲームでよくアニメーションさせるものは、以下の5つです  
 
@@ -276,17 +277,3 @@ Transition -> Inspector -> 赤い枠に注目してください
 ### ・ Scale
 ### ・ Sprite
 ### ・ Color
-
-## 応用
-1. [AssetStore](https://assetstore.unity.com/packages/2d/characters/bandits-pixel-art-104130#description) でアセットをダウンロード
-
-2. UnityHub にログインしているメールアドレスで、AssetStore にログイン又は新規登録
-
-3. ダウンロードが終わったら、フォルダをクリックすると下記のような確認が出てくるので、Unity Editor を開くをクリック
-
-![Bandits - Pixel Art _ 2D Characters _ Unity Asset Store - Google Chrome 2022_05_11 20_02_57](https://user-images.githubusercontent.com/75156278/167835152-8b79d3ee-dcff-4959-8749-033ed387443c.png)
-
-
-4. 必要なものだけをインポート
-
-![lecture-meeting - 02_Scene - Windows, Mac, Linux - Unity 2021 2 14f1 Personal _DX11_ 2022_05_11 18_53_49](https://user-images.githubusercontent.com/75156278/167833757-692bb1e5-0cc6-4a5d-bbeb-b93000d3aa8a.png)
