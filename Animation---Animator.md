@@ -197,6 +197,11 @@ Inspector / Loop Time にチェックを入れます
 
 ## 2. 複数のアニメーションを操作する
 [UnityPackage](https://github.com/RyutoShimada/lecture-meeting/raw/master/UnityPackages/AnimationTest.unitypackage) をダウンロードしてインポート  
+<br>
+![スクリーンショット 2022-05-18 151918](https://user-images.githubusercontent.com/75156278/168970764-3f254ed9-f414-4e51-98b6-756b9c34324f.png)
+
+Animatorウィンドウ -> 0ステート -> Inspector -> Motion に MoveRight をアサイン  
+
 
 ## 3. 実践
 
