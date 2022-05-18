@@ -218,13 +218,13 @@ Animationsフォルダから MoveRight 以外の Animation をそれぞれアサ
 <br>
 ### アニメーションを再生していく
 想定だと...  
-1. 右へ移動  
-2. 赤色  
-3. 円形  
-4. 左へ移動  
+1. 右へ移動
+2. 赤色
+3. 円形
+4. 左へ移動
 5. 回転  
-<br>
-これが繰り返される  
+
+これが繰り返されるはず  
 <br>
 <img src="https://user-images.githubusercontent.com/75156278/168987029-5fa2dc18-d768-4ace-9f4d-be9731782c85.gif" width="600" height="350">  
 
@@ -254,7 +254,7 @@ Square(GameObject) -> Inspector -> Animator -> Apply Root Motion にチェック
 青色のバーが終わる前に、次の青色のバーが動き始めていますね  
 つまり、前のアニメーションが終了する前に、次のアニメーションが再生されてしまっている状態です  
 <br>
-![スクリーンショット 2022-05-18 174405](https://user-images.githubusercontent.com/75156278/168998201-837c69a2-58d6-461e-8421-ca74ed2f6bb0.png)  
+<img src="https://user-images.githubusercontent.com/75156278/168998201-837c69a2-58d6-461e-8421-ca74ed2f6bb0.png" width="600" height="400">  
 Transition -> Inspector -> 赤い枠に注目してください  
 これは、前後の2つのアニメーションをどのように遷移させるかを設定する項目です  
 2Dではほとんど使わないので、前のアニメーションが終わってから、次のアニメーションを再生するようにしましょう  
@@ -262,7 +262,7 @@ Transition -> Inspector -> 赤い枠に注目してください
 <img src="https://user-images.githubusercontent.com/75156278/168999533-3d8b692d-6ab3-4073-aeee-8135ce12f624.gif" width="500" height="300">  
 この動作を全ての Transition で行ってください  
 <br>
-<img src="https://user-images.githubusercontent.com/75156278/169000770-a868242a-d258-413d-8f3a-7a25fd027660.gif" width="500" height="300">  
+<img src="https://user-images.githubusercontent.com/75156278/169000770-a868242a-d258-413d-8f3a-7a25fd027660.gif" width="700" height="500">  
 これでちゃんとアニメーションするようになりました！  
 ### プログラミングと組み合わせる
 
