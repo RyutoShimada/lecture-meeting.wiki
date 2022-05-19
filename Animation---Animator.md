@@ -279,6 +279,15 @@ Entry の Transition は消せないので、このままだと、勝手にア�
 なので、空の State を作成します  
 <br>
 <img src="https://user-images.githubusercontent.com/75156278/169279284-e25c53cf-42a0-4588-9f7b-564c99e86124.gif" width="700" height="500">  
+Entry を右クリック -> Set StateMachine Default State を左クリック -> DefaultState にしたい State を左クリック  
+<br>
+次にプログラムを書いていきます  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/169279897-c2c7a87a-0d4e-4a4c-aef4-c69046a2f109.png" width="500" height="500">  
+Projectウィンドウで右クリック -> Create -> C# Script  
+名前を **Test** に変更  
+<br>
+
 
 
 # 実践
