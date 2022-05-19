@@ -283,11 +283,7 @@ Entry を右クリック -> Set StateMachine Default State を左クリック ->
 <br>
 次にプログラムを書いていきます  
 <br>
-<img src="https://user-images.githubusercontent.com/75156278/169279897-c2c7a87a-0d4e-4a4c-aef4-c69046a2f109.png" width="500" height="500">  
-Projectウィンドウで右クリック -> Create -> C# Script  
-名前を **Test** に変更  
-<br>
-
+[Script.unitypackage](https://github.com/RyutoShimada/lecture-meeting/raw/master/UnityPackages/Script.unitypackage) をダウンロードしてインポートしてください  
 
 
 # 実践
