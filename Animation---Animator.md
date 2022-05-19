@@ -282,6 +282,7 @@ Entry の Transition は消せないので、このままだと、勝手にア�
 Entry を右クリック -> Set StateMachine Default State を左クリック -> DefaultState にしたい State を左クリック  
 <br>
 次にプログラムを書いていきます  
+今回はすでに作成したスクリプトを使います  
 <br>
 [Script.unitypackage](https://github.com/RyutoShimada/lecture-meeting/raw/master/UnityPackages/Script.unitypackage) をダウンロードしてインポートしてください  
 
