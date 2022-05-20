@@ -285,7 +285,7 @@ Entry を右クリック -> Set StateMachine Default State を左クリック ->
 今回はすでに作成したスクリプトを使います  
 <br>
 [Script.unitypackage](https://github.com/RyutoShimada/lecture-meeting/raw/master/UnityPackages/Script.unitypackage) をダウンロードしてインポートしてください  
-
+インポートできたら、Animatorコンポーネントがついてる GameObject にアタッチしてください  
 
 # 実践
 
