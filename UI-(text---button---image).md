@@ -18,7 +18,7 @@ Gameウィンドウの左下に小さく出ている
 ## 2. Text を編集
 ![スクリーンショット 2022-05-20 185626](https://user-images.githubusercontent.com/75156278/169513519-3c20e58d-cd65-4b5f-a8b0-c211c06bc174.png)  
 よく編集する箇所は赤枠のところです  
-<br>
+### Font Size
 まずは、このままだと小さくて見えづらいので、Font Size の値を変更して大きさを変えましょう  
 <br>
 <img src="https://user-images.githubusercontent.com/75156278/169510583-fd2bf6db-cb7a-4afd-b614-adc7dd589892.gif" width="700" height="300">  
@@ -26,10 +26,46 @@ Gameウィンドウの左下に小さく出ている
 これは、TextObject の Width と Height の大きさを FontSize が越えた時に、はみ出して表示させるか、改行させるかという設定が原因です  
 現状は、縦にも横にもはみ出さずに改行しようとしているので、表示しきれずに消えている状態です  
 2ヵ所の設定を変更することで、消えなくなります  
-<br>
+### Horizontal Overflow & Vertical Overflow
 ![スクリーンショット 2022-05-20 185238](https://user-images.githubusercontent.com/75156278/169511330-2f4abfab-2d32-41f4-928a-fc8de5040ce6.png)  
 Inspector / Text / Paragraph / Horizontal Overflow & Vertical Overflow を Wrap から Overflow に変更してください  
 そして、Text の位置が見えづらいので、Inspector / Rect Transform を右クリックして、Reset をクリックしてください  
 <br>
 <img src="https://user-images.githubusercontent.com/75156278/169511878-07d69f68-c046-48a3-80aa-27a5ac255570.gif" width="700" height="300">  
 これでサイズを変えても消えなくなりました  
+### Text
+ここで表示させるテキスト内容を変更出来ます  
+Text 内に書いてある New Text を消して、**こんにちは**と書いてみましょう  
+Gameビューに表示されているテキストが変更されていれば大丈夫です  
+### Font
+ここでフォントを変更出来ます  
+[http://www.fontna.com/blog/1706/](http://www.fontna.com/blog/1706/) からダウンロードして、フォントを変更してみましょう  
+※フォントを変えるだけでも、ゲーム全体のクオリティが高くなるので、積極的に使っていきましょう  
+フォントを選ぶ際には、利用規約に気を付けましょう  
+商用OK、クレジット表記不要、この辺りのものなら使い勝手が良いでしょう  
+<br>
+![スクリーンショット 2022-05-20 185926](https://user-images.githubusercontent.com/75156278/169515403-60be0a94-0a53-4d7c-8429-b806f16d768b.png)  
+下の旧バージョンをダウンロード  
+<br>
+zip を解凍して、C:\Users\...\Downloads\LightNovelPOP_FONT\LightNovelPOP_FONT\ラノベPOP.otf  を Unity にドラッグ＆ドロップ  
+Font にアタッチして、テキストの見た目が変わっていれば大丈夫です  
+### Font Style
+・Normal -> そのまま  
+・Bold -> 太くなる  
+・Italic -> 斜めになる  
+・Bold And Italic -> 太くなって斜めになる  
+<br>
+それぞれ試してみてください  
+大体 Normal と Bold しか使わないです  
+### Alignment
+テキストの揃え方です  
+<img src="https://user-images.githubusercontent.com/75156278/169516954-ef66e08b-82c8-4e78-9fe1-7691a6bc3ee9.gif" width="700" height="300">  
+基本中央揃えで、スコアやタイムなどの端っこに表示させたいものは、端に寄せます  
+### Color
+テキストの色を変更できます  
+<img src="https://user-images.githubusercontent.com/75156278/169517418-c6efe8f9-7306-46c0-9515-67b232e20b59.gif" width="700" height="400">  
+# Image
+# Button
+# 注意
+・レイヤー
+・アンカー
