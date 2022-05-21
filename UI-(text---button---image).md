@@ -68,7 +68,7 @@ Font にアタッチして、テキストの見た目が変わっていれば大
 Hierarchyで右クリック -> UI -> Image を左クリック  
 <br>
 ## 2. Source Image を変更
-[Sprites.unitypackage]() をダウンロード&インポート  
+[Sprites.unitypackage](https://github.com/RyutoShimada/lecture-meeting/raw/master/UnityPackages/Sprites.unitypackage) をダウンロード&インポート  
 ※ペイントでテキトーに作ったものです  
 <br>
 ![スクリーンショット 2022-05-21 175531](https://user-images.githubusercontent.com/75156278/169645571-afbac113-f124-49be-915a-1d7d4d3460c6.png)  
