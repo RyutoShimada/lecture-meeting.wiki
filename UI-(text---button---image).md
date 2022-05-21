@@ -82,7 +82,12 @@ Text と同様に色の変更が出来ます
 # Button
 ボタンから様々なアクションが出来る  
 ## 1. Button を作成
+![スクリーンショット 2022-05-21 190420](https://user-images.githubusercontent.com/75156278/169646624-ddc4c48a-5d55-46b0-8870-46c9a578c9df.png)  
 Hierarchyで右クリック -> UI -> Legacy -> Button を左クリック  
+<br>
+位置や大きさを良い感じに整えてください  
+Hierarchy の Button の 子供に Text があるので、先程と同じように良い感じに整えてください  
+<br>
 # 注意
 ・レイヤー  
 ・アンカー  
