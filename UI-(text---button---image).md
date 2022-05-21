@@ -73,6 +73,7 @@ Hierarchyで右クリック -> UI -> Image を左クリック
 ![スクリーンショット 2022-05-21 175531](https://user-images.githubusercontent.com/75156278/169645571-afbac113-f124-49be-915a-1d7d4d3460c6.png)  
 インポートした Sprite / Inspector / Texture Type を確認してください  
 Sprite (2D and UI) になっていれば大丈夫です  
+あとは、Source Image に **スマイル01** をアサインすれば、画像を変更できます  
 ## 3. Color を変更
 Text と同様に色の変更が出来ます  
 ※色違いのイラストを作りたい場合は、オリジナルの色は白にしていないと、Color での調整が難しくなります  
@@ -91,12 +92,22 @@ Gameシーン上には存在しないので、GameObjectなどとは干渉しな
 # プログラミングと組み合わせる
 [Scripts.unitypackage]() をダウンロード&インポート  
 ## Text
-空の GameObject を作成し、TextTestScript をアタッチ  
+空の GameObject を作成し、TestTextScript をアタッチ  
 作成した Text (Legacy) を TestTextScript の Text にアサイン  
 実行するとタイマーが表示されます  
 <br>
 <img src="https://user-images.githubusercontent.com/75156278/169643734-b7d83ac4-4db1-4c78-a3e0-7e8262e6875a.gif" width="600" height="400">  
 このように、スクリプトからテキストを変更することもできます  
 ## Image
-
+空の GameObject を作成し、TestImageScript をアタッチ  
+作成した Image を TestImageScript の Imgae Object にアサイン  
+インポートしてきたスマイル01とスマイル02を Source1 と Source2 にアサイン  
+Interval を 0.1 に設定  
+<br>
+![スクリーンショット 2022-05-21 182936](https://user-images.githubusercontent.com/75156278/169646350-2ba7dca6-31c0-4a0b-93b8-a8ae90a68ab7.png)  
+こんな感じに設定できていれば大丈夫です  
+実行すると画像が切り替わります  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/169646475-e2f4422c-8a38-4a91-a319-30c52d4a030d.gif" width="600" height="400">  
+このように、スクリプトから画像を変更することもできます  
 ## Button
