@@ -62,7 +62,25 @@ Font にアタッチして、テキストの見た目が変わっていれば大
 テキストの色を変更できます  
 <img src="https://user-images.githubusercontent.com/75156278/169517418-c6efe8f9-7306-46c0-9515-67b232e20b59.gif" width="700" height="400">  
 # Image
+画像を表示できる  
+## 1. Image を作成
+![スクリーンショット 2022-05-21 174901](https://user-images.githubusercontent.com/75156278/169645405-490656be-8702-4a69-b9dc-7b5d3232d3cc.png)  
+Hierarchyで右クリック -> UI -> Image を左クリック  
+<br>
+## 2. Source Image を変更
+[Sprites.unitypackage]() をダウンロード&インポート  
+※ペイントでテキトーに作ったものです  
+<br>
+![スクリーンショット 2022-05-21 175531](https://user-images.githubusercontent.com/75156278/169645571-afbac113-f124-49be-915a-1d7d4d3460c6.png)  
+インポートした Sprite / Inspector / Texture Type を確認してください  
+Sprite (2D and UI) になっていれば大丈夫です  
+## 3. Color を変更
+Text と同様に色の変更が出来ます  
+※色違いのイラストを作りたい場合は、オリジナルの色は白にしていないと、Color での調整が難しくなります  
 # Button
+ボタンから様々なアクションが出来る  
+## 1. Button を作成
+Hierarchyで右クリック -> UI -> Legacy -> Button を左クリック  
 # 注意
 ・レイヤー  
 ・アンカー  
