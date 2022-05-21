@@ -1,12 +1,12 @@
 ## GitHub / Sourcetree を使って出来ること
 下記のファイルをダウンロードしてください。  
 [GitHub_Sourcetreeを学ぶ.pdf](https://github.com/RyutoShimada/lecture-meeting/files/8694332/GitHub_Sourcetree.pdf)  
-
+## 注意
+AssetStore から持ってきたデータなどの、他人が制作したものは、利用規約に反する可能背があるので GitHub には上げないようにしましょう  
+AssetStoreTools というフォルダに入れておけば、Git が追わなくなる  
 ## よく分からなかった人向けに...
 最初は分からなくて当然です。  
 私も最初は分かりませんでしたが、なんとなく使っていたら、なんとなく分かってきた感じです。  
-
-
 ### しかし！  
 
 ゲームジャム中によく分からないままテキトーにやってしまうと、チームに迷惑をかける可能性があります。  
