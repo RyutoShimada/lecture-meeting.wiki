@@ -66,6 +66,7 @@ Font にアタッチして、テキストの見た目が変わっていれば大
 # 注意
 ・レイヤー  
 ・アンカー  
+・CanvasScaler をスクリーンサイズに合わせる  
 ![101c585816efd5dfad324621e1516213_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169509550-d71c68f8-49d9-4482-ac5e-62a39ea3dfa5.gif)  
 Gameシーン上には存在しないので、GameObjectなどとは干渉しない
 # プログラミングと組み合わせる
