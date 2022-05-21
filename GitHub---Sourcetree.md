@@ -1,6 +1,5 @@
 ## GitHub / Sourcetree を使って出来ること
-下記のファイルをダウンロードしてください。  
-[GitHub_Sourcetreeを学ぶ.pdf](https://github.com/RyutoShimada/lecture-meeting/files/8694332/GitHub_Sourcetree.pdf)  
+[GitHub_Sourcetreeを学ぶ.pdf](https://github.com/RyutoShimada/lecture-meeting/files/8694332/GitHub_Sourcetree.pdf) をダウンロード  
 ## 注意
 AssetStore から持ってきたデータなどの、他人が制作したものは、利用規約に反する可能背があるので GitHub には上げないようにしましょう  
 AssetStoreTools というフォルダに入れておけば、Git が追わなくなる  
