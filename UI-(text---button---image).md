@@ -73,7 +73,7 @@ Gameシーン上には存在しないので、GameObjectなどとは干渉しな
 [Scripts.unitypackage]() をダウンロード&インポート  
 ## Text
 空の GameObject を作成し、TextTestScript をアタッチ  
-作成した Text (Legacy) を TextTestScript の Text にアサイン  
+作成した Text (Legacy) を TestTextScript の Text にアサイン  
 実行するとタイマーが表示されます  
 <br>
 <img src="https://user-images.githubusercontent.com/75156278/169643734-b7d83ac4-4db1-4c78-a3e0-7e8262e6875a.gif" width="600" height="400">  
