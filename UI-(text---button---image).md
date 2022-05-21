@@ -66,7 +66,6 @@ Font にアタッチして、テキストの見た目が変わっていれば大
 ## 1. Image を作成
 ![スクリーンショット 2022-05-21 174901](https://user-images.githubusercontent.com/75156278/169645405-490656be-8702-4a69-b9dc-7b5d3232d3cc.png)  
 Hierarchyで右クリック -> UI -> Image を左クリック  
-<br>
 ## 2. Source Image を変更
 [Sprites.unitypackage](https://github.com/RyutoShimada/lecture-meeting/raw/master/UnityPackages/Sprites.unitypackage) をダウンロード&インポート  
 ※ペイントでテキトーに作ったものです  
@@ -77,6 +76,8 @@ Sprite (2D and UI) になっていれば大丈夫です
 ## 3. Color を変更
 Text と同様に色の変更が出来ます  
 ※色違いのイラストを作りたい場合は、オリジナルの色は白にしていないと、Color での調整が難しくなります  
+<br>
+![8f93e25c6e4dd4204b27b3557f317141_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169645969-24aafc39-5a7f-49f6-abb1-27f57ce0c5bb.gif)  
 # Button
 ボタンから様々なアクションが出来る  
 ## 1. Button を作成
