@@ -3,6 +3,7 @@
 <br>
 ![スクリーンショット 2022-05-20 183937](https://user-images.githubusercontent.com/75156278/169507777-de5a8183-203a-4bc3-8e3f-5234b47fdb30.png)  
 タイトルシーンに使われたり、ゲーム中のスコアやメニューボタンに使われる  
+
 # Text
 文字を表示できる  
 ## 1. Text を作成
@@ -61,6 +62,16 @@ Font にアタッチして、テキストの見た目が変わっていれば大
 ### Color
 テキストの色を変更できます  
 <img src="https://user-images.githubusercontent.com/75156278/169517418-c6efe8f9-7306-46c0-9515-67b232e20b59.gif" width="700" height="400">  
+## 3. プログラミングと組み合わせる
+[Scripts.unitypackage]() をダウンロード&インポート  
+<br>
+空の GameObject を作成し、TestTextScript をアタッチ  
+作成した Text (Legacy) を TestTextScript の Text にアサイン  
+実行するとタイマーが表示されます  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/169643734-b7d83ac4-4db1-4c78-a3e0-7e8262e6875a.gif" width="600" height="400">  
+このように、スクリプトからテキストを変更することもできます  
+
 # Image
 画像を表示できる  
 ## 1. Image を作成
@@ -79,31 +90,7 @@ Text と同様に色の変更が出来ます
 ※色違いのイラストを作りたい場合は、オリジナルの色は白にしていないと、Color での調整が難しくなります  
 <br>
 ![8f93e25c6e4dd4204b27b3557f317141_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169645969-24aafc39-5a7f-49f6-abb1-27f57ce0c5bb.gif)  
-# Button
-ボタンから様々なアクションが出来る  
-## 1. Button を作成
-![スクリーンショット 2022-05-21 190420](https://user-images.githubusercontent.com/75156278/169646624-ddc4c48a-5d55-46b0-8870-46c9a578c9df.png)  
-Hierarchyで右クリック -> UI -> Legacy -> Button を左クリック  
-<br>
-位置や大きさを良い感じに整えてください  
-Hierarchy の Button の 子供に Text があるので、先程と同じように良い感じに整えてください  
-<br>
-# 注意
-・レイヤー  
-・アンカー  
-・CanvasScaler をスクリーンサイズに合わせる  
-![101c585816efd5dfad324621e1516213_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169509550-d71c68f8-49d9-4482-ac5e-62a39ea3dfa5.gif)  
-Gameシーン上には存在しないので、GameObjectなどとは干渉しない
-# プログラミングと組み合わせる
-[Scripts.unitypackage]() をダウンロード&インポート  
-## Text
-空の GameObject を作成し、TestTextScript をアタッチ  
-作成した Text (Legacy) を TestTextScript の Text にアサイン  
-実行するとタイマーが表示されます  
-<br>
-<img src="https://user-images.githubusercontent.com/75156278/169643734-b7d83ac4-4db1-4c78-a3e0-7e8262e6875a.gif" width="600" height="400">  
-このように、スクリプトからテキストを変更することもできます  
-## Image
+## 4. プログラミングと組み合わせる
 空の GameObject を作成し、TestImageScript をアタッチ  
 作成した Image を TestImageScript の Imgae Object にアサイン  
 インポートしてきたスマイル01とスマイル02を Source1 と Source2 にアサイン  
@@ -115,4 +102,27 @@ Interval を 0.1 に設定
 <br>
 <img src="https://user-images.githubusercontent.com/75156278/169646475-e2f4422c-8a38-4a91-a319-30c52d4a030d.gif" width="600" height="400">  
 このように、スクリプトから画像を変更することもできます  
-## Button
+
+# Button
+Button は、先程やった Text + Image + Button という構成でできています  
+ボタンを使うことで様々なアクションが出来ます  
+## 1. Button を作成
+![スクリーンショット 2022-05-21 190420](https://user-images.githubusercontent.com/75156278/169646624-ddc4c48a-5d55-46b0-8870-46c9a578c9df.png)  
+Hierarchyで右クリック -> UI -> Legacy -> Button を左クリック  
+<br>
+位置や大きさを良い感じに整えてください  
+Hierarchy の Button の 子供に Text があるので、先程と同じように良い感じに整えてください  
+## 2. On Click()
+ボタンを押したときに、登録されているイベントを実行することが出来ます  
+Text と Image でプログラミングを使って行った動作を Button でやってみましょう  
+<br>
+### On Click() で Text を変更する
+### On Click() で Imgae を変更する
+## 3. プログラミングと組み合わせる
+
+# 注意
+・レイヤー  
+・アンカー  
+・CanvasScaler をスクリーンサイズに合わせる  
+![101c585816efd5dfad324621e1516213_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169509550-d71c68f8-49d9-4482-ac5e-62a39ea3dfa5.gif)  
+Gameシーン上には存在しないので、GameObjectなどとは干渉しない
