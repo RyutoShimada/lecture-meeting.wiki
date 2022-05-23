@@ -65,7 +65,7 @@ Font にアタッチして、テキストの見た目が変わっていれば大
 テキストの色を変更できます  
 <img src="https://user-images.githubusercontent.com/75156278/169517418-c6efe8f9-7306-46c0-9515-67b232e20b59.gif" width="700" height="400">  
 ## 3. プログラミングと組み合わせる
-[Scripts.unitypackage]() をダウンロード&インポート  
+[UI-Scripts.unitypackage](https://github.com/RyutoShimada/lecture-meeting/raw/master/UnityPackages/UI-Scripts.unitypackage) をダウンロード&インポート  
 <br>
 空の GameObject を作成し、TestTextScript をアタッチ  
 オブジェクトの名前は **TestText** に変更しておきましょう  
