@@ -286,13 +286,10 @@ Entry を右クリック -> Set StateMachine Default State を左クリック ->
 <br>
 [Script.unitypackage](https://github.com/RyutoShimada/lecture-meeting/raw/master/UnityPackages/Script.unitypackage) をダウンロードしてインポートしてください  
 インポートできたら、Animatorコンポーネントがついてる GameObject にアタッチしてください  
-
+<br>
+![スクリーンショット 2022-05-23 224453](https://user-images.githubusercontent.com/75156278/169833355-cb0bdc1b-7ac6-4e13-85ed-687134bac954.png)  
+AnimationStateName に **MoveRight** と入力してください  
+実行して、アニメーションが再生されていれば大丈夫です！  
+他の Animation State を入力して、再生されるか試してみてください  
+これでプログラムからアニメーションを再生させることが出来るようになりました  
 # 実践
-
-2Dゲームでよくアニメーションさせるものは、以下の5つです  
-
-### ・ Position
-### ・ Rotation
-### ・ Scale
-### ・ Sprite
-### ・ Color
