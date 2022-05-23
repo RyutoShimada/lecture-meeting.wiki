@@ -293,3 +293,6 @@ AnimationStateName に **MoveRight** と入力してください
 他の Animation State を入力して、再生されるか試してみてください  
 これでプログラムからアニメーションを再生させることが出来るようになりました  
 # 実践
+Animation と UI を使って、タイトルシーンを作ってみましょう！  
+[https://assetstore.unity.com/packages/2d/characters/sunny-land-103349#description](https://assetstore.unity.com/packages/2d/characters/sunny-land-103349#description) からアセットをダウンロードして下さい  
+※今回は、アセットを選んでいると時間がかかるので、全員同じアセットを使ってもらいます  
