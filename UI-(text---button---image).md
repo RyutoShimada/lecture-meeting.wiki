@@ -124,10 +124,18 @@ Hierarchy の Button の 子供に Text があるので、先程と同じよう�
 ![スクリーンショット 2022-05-23 113303](https://user-images.githubusercontent.com/75156278/169732715-6b2ef106-41a4-41e2-b257-3b4bdd855414.png)  
 
 None (Object) には、オブジェクトをアサインすることが出来ます  
-そして、そのオブジェクトにアタッチされているコンポーネントの機能を、ボタンが押された時に呼び出すことが出来ます  
+そして、そのオブジェクトにアタッチされているコンポーネントの機能(関数)を、ボタンが押された時に呼び出すことが出来ます  
 <br>
 Text と Image でプログラミングを使って行った動作を Button でやってみましょう  
 ### On Click() で Text を変更する
+作った Textオブジェクトをアサインしてみましょう  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/169733098-2f65d9ab-050f-4439-9d2f-be3c241d6946.gif" width="500" height="600">  
+No Function -> Text -> string text を左クリック  
+すると、入力できるところが出てきます  
+そこに**ボタン**と入力してみましょう  
+<br>
+
 ### On Click() で Image を変更する
 ## 3. プログラミングと組み合わせる
 
