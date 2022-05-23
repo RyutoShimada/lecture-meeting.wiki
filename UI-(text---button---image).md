@@ -135,7 +135,8 @@ No Function -> Text -> string text を左クリック
 すると、入力できるところが出てきます  
 そこに**ボタン**と入力してみましょう  
 <br>
-
+<img src="https://user-images.githubusercontent.com/75156278/169733946-66a82fb1-512d-42c1-83f5-be01ad261f38.gif" width="600" height="400">  
+ボタンを押したタイミングで、文字が変わりましたね  
 ### On Click() で Image を変更する
 ## 3. プログラミングと組み合わせる
 
