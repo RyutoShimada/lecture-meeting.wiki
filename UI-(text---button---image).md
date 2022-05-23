@@ -226,3 +226,4 @@ Text / Inspector / Rect Transform の赤を左クリックし、左上に設定�
 <br>
 <img src="https://user-images.githubusercontent.com/75156278/169780897-e9f9aeee-60cf-4add-943d-b0b774665d1d.gif" width="800" height="400">  
 これで、Canvas の大きさに合わせて、変更されるようになりました  
+こうすることで、背景の大きさを変更する必要がなくなりました！
