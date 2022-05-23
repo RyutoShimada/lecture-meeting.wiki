@@ -172,7 +172,41 @@ TestText**Object** から TestText**Script** に変わっています
 実行してみましょう  
 ![c410eaec34f24e15f7bf43328396e833_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169742238-57319868-8564-4950-a6e7-8d3e060676f5.gif)  
 これで、自分で作成したスクリプトから関数を呼び出すことが出来ました！  
+
 # 注意
-+ レイヤー  
-+ アンカー  
-+ Canvas Scaler をスクリーンサイズに合わせる  
+## Layer
+UIを表示する順番です  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/169773334-6061a758-8146-4408-b971-fee0ea77701d.gif" width="500" height="400">  
+Hierarchy / Canvas の中で、上に行くほど奥に表示され、下に行くほど手前に表示されます  
+
+## Canvas Scaler - UI Scale Mode -
+画面比率が変わっても、UI の大きさが変わらないように、設定した画面比率を基に UI の大きさを決めるよう設定します  
+何も設定せずに、画面比率が変わると...  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/169776043-bb907f06-0ce9-4075-a19a-c11f700c7a0f.gif" width="600" height="400">  
+このように、UI の大きさが変わってしまいます  
+皆さんのモニターと同じサイズでゲームをしてもらう場合は大丈夫ですが、大きいモニターや小さいモニターでプレイした場合、UI のサイズが異なってしまいます  
+<br>
+![スクリーンショット 2022-05-23 165204](https://user-images.githubusercontent.com/75156278/169774782-a5bfd426-b80f-4749-8686-f60dd7cd9edf.png)  
+Canvas / Canvas Scaler に注目してください  
+<br>
+![スクリーンショット 2022-05-23 165414](https://user-images.githubusercontent.com/75156278/169774918-4d965574-e73f-4011-8679-841e9e291cc2.png)  
+Constant Pixel Size から Scale With Screen Size に変更し、x を**1920**、y を**1080**に設定します  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/169775960-a46cff7a-0c36-4930-95ca-3220a7a5f499.gif" width="600" height="400">  
+これで、画面比率が変わって、UI の大きさが 1920 × 1080 に固定されました  
+
+## Anchor
+これを設定することで、UI の位置が画面比率に合わせて固定されるようになります  
+たとえば、「こんにちは」というテキストを左上の角に固定したいとき、Anchor を設定していないと...  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/169777593-9284fe72-78e7-4443-886b-37d834ea4ea1.gif" width="600" height="400">  
+このように、画面比率によって全然位置が変わってしまいます  
+こうならないように、Anchor を設定していきます  
+<br>
+![3dd2ad51629c2dd0aa8dbc3f4c6fff69_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169778296-914da305-18c0-49d8-ad8f-ab34425c38f0.gif)  
+Text / Inspector / Rect Transform の赤を左クリックし、左上に設定してください  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/169778662-44e45acc-04d5-4fbf-ad34-098f7817b771.gif" width="500" height="400">  
+これで、「こんにちは」というテキストを左上の角に固定できるようになりました  
