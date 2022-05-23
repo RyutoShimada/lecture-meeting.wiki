@@ -210,3 +210,19 @@ Text / Inspector / Rect Transform の赤を左クリックし、左上に設定�
 <br>
 <img src="https://user-images.githubusercontent.com/75156278/169778662-44e45acc-04d5-4fbf-ad34-098f7817b771.gif" width="500" height="400">  
 これで、「こんにちは」というテキストを左上の角に固定できるようになりました  
+
+## UI の背景
+背景を UI としておく時に、ちょっとしたコツがあります  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/169779451-3dba1106-6c76-41fe-87c9-016d39e5dcbe.png" width="900" height="400">  
+このように、背景の大きさを画面比率に合わせて作るのも良いですが、ちょっと問題があります  
+<br>
+それは、開発最中に画面比率を変更することになった場合です  
+フルHD(1920 x 1080) でやる予定が、4K(3840 x 2160)に変更された場合  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/169780769-b8a01086-3c7b-43c5-b786-99c48609341a.png" width="900" height="500">  
+このままだと、Canvas Scale と 背景の大きさを変更しなくてはなりません  
+そこで、Anchor を使います  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/169780897-e9f9aeee-60cf-4add-943d-b0b774665d1d.gif" width="800" height="400">  
+これで、Canvas の大きさに合わせて、変更されるようになりました  
