@@ -66,7 +66,7 @@ Font にアタッチして、テキストの見た目が変わっていれば大
 [Scripts.unitypackage]() をダウンロード&インポート  
 <br>
 空の GameObject を作成し、TestTextScript をアタッチ  
-オブジェクトの名前は**TestText**に変更しておきましょう  
+オブジェクトの名前は **TestText** に変更しておきましょう  
 作成した Text (Legacy) を TestTextScript の Text にアサイン  
 実行するとタイマーが表示されます  
 <br>
@@ -98,7 +98,7 @@ Text と同様に色の変更が出来ます
 ![8f93e25c6e4dd4204b27b3557f317141_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169645969-24aafc39-5a7f-49f6-abb1-27f57ce0c5bb.gif)  
 ## 4. プログラミングと組み合わせる
 空の GameObject を作成し、TestImageScript をアタッチ  
-オブジェクトの名前は**TestImage**に変更しておきましょう  
+オブジェクトの名前は **TestImage** に変更しておきましょう  
 作成した Image を TestImageScript の Imgae Object にアサイン  
 インポートしてきたスマイル01とスマイル02を Source1 と Source2 にアサイン  
 Interval を 0.1 に設定  
@@ -155,10 +155,21 @@ No Function -> Imgae -> Sprite sprite を左クリック
 先程は Unity既存のオブジェクトの機能を呼び出していましたが、基本的には自分で作ったオブジェクトの機能(関数)を呼び出すことがほとんどです  
 <br>
 まずは、Button をデュプリケート(Ctrl + D) し、名前を **TextButton** と **ImageButton** に変更しておきましょう  
-![スクリーンショット 2022-05-23 124142](https://user-images.githubusercontent.com/75156278/169739271-3ab53c8c-ba5c-449a-91fe-5b97f6d01567.png)  
+それぞれの Button の Text / Text を **Text** と **Image** に変更しておきましょう  
+![スクリーンショット 2022-05-23 130031](https://user-images.githubusercontent.com/75156278/169740982-74d20599-face-4fe3-98cc-327b28d041ba.png)  
 こんな感じになっていれば大丈夫です  
 <br>
-
+それぞれの Button の On Click に TestTextObject と TestImageObject をアサインしましょう  
+<br>
+![c789fcfb9686563567e32dc06c6250ef_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169740471-03df4d0e-67e6-4b4f-914a-e556b2438497.gif)  
+No Function -> TestText -> ControlTime を左クリック  
+これは、TestTextObject の TestTextScript の ControlTime を実行するということです (TestText.TestText.ControlTime())  
+![56912ef303cad748297746da6f52b680_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169741202-165f3375-525a-4fbf-9f0c-a010d65225a7.gif)  
+TestText**Object** から TestText**Script** に変わっています  
+<br>
+実行してみましょう  
+![c410eaec34f24e15f7bf43328396e833_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169742238-57319868-8564-4950-a6e7-8d3e060676f5.gif)  
+これで、自分で作成したスクリプトから関数を呼び出すことが出来ました！  
 # 注意
 ・レイヤー  
 ・アンカー  
