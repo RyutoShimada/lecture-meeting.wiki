@@ -1,2 +1,15 @@
-## Tilemap を使って出来ること  
-マップを簡単に作ることが出来る
+# Tilemap を使って出来ること  
+マップを簡単に作ることが出来る  
+
+# 注意
+![スクリーンショット 2022-05-23 232612](https://user-images.githubusercontent.com/75156278/169845685-465bd61e-a894-4934-804a-9553e6e73c39.png)  
+Sprite を作成すると、小さすぎたり、大きすぎたりする  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/169845953-b49bd8d2-782a-4c55-8d58-a7908c815ff7.gif" width="700" height="400">  
+Sprite の保存場所に行って、Sprite ではなく、Texture 2D を選択し、Inspector / Pixels Per Unit を100から10に変更し、**Apply** を左クリック  
+これで、Scale を大きくし過ぎてぼやけることが無くなる  
+<br>
+ちなみに、Pixels Per Unit で何をやっているのかというと、Unity にあるマス目を Unit と言うらしく、その 1Unit に何ピクセル描画させるかを設定しているそうです  
+![スクリーンショット 2022-05-23 233140](https://user-images.githubusercontent.com/75156278/169847967-674568a3-d382-402c-a9a5-4745bde24395.png)  
+<br>
+[参考ドキュメント](https://docs.unity3d.com/ja/2018.4/Manual/Tilemap-Isometric-SpritesImport.html#:~:text=Pixels%20Per%20Unit%20(PPU)%20%2D,%E3%81%8B%E3%82%89%E3%82%82%E5%BD%B1%E9%9F%BF%E3%81%95%E3%82%8C%E3%81%BE%E3%81%99%E3%80%82)
