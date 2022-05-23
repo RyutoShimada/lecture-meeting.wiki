@@ -118,16 +118,22 @@ Hierarchyで右クリック -> UI -> Legacy -> Button を左クリック
 位置や大きさを良い感じに整えてください  
 Hierarchy の Button の 子供に Text があるので、先程と同じように良い感じに整えてください  
 ## 2. On Click()
-ボタンを押したときに、登録されているイベントを実行することが出来ます  
-Text と Image でプログラミングを使って行った動作を Button でやってみましょう  
+![スクリーンショット 2022-05-23 112843](https://user-images.githubusercontent.com/75156278/169732670-26c1c9f0-9ba0-493a-8d04-44ff5b302cb8.png)  
+＋ボタンを押してください  
 <br>
+![スクリーンショット 2022-05-23 113303](https://user-images.githubusercontent.com/75156278/169732715-6b2ef106-41a4-41e2-b257-3b4bdd855414.png)  
+
+None (Object) には、オブジェクトをアサインすることが出来ます  
+そして、そのオブジェクトにアタッチされているコンポーネントの機能を、ボタンが押された時に呼び出すことが出来ます  
+<br>
+Text と Image でプログラミングを使って行った動作を Button でやってみましょう  
 ### On Click() で Text を変更する
-### On Click() で Imgae を変更する
+### On Click() で Image を変更する
 ## 3. プログラミングと組み合わせる
 
 # 注意
 ・レイヤー  
 ・アンカー  
-・CanvasScaler をスクリーンサイズに合わせる  
+・Canvas Scaler をスクリーンサイズに合わせる  
 ![101c585816efd5dfad324621e1516213_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169509550-d71c68f8-49d9-4482-ac5e-62a39ea3dfa5.gif)  
 Gameシーン上には存在しないので、GameObjectなどとは干渉しない
