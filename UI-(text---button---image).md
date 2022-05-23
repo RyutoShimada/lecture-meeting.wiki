@@ -173,6 +173,6 @@ TestText**Object** から TestText**Script** に変わっています
 ![c410eaec34f24e15f7bf43328396e833_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169742238-57319868-8564-4950-a6e7-8d3e060676f5.gif)  
 これで、自分で作成したスクリプトから関数を呼び出すことが出来ました！  
 # 注意
-・レイヤー  
-・アンカー  
-・Canvas Scaler をスクリーンサイズに合わせる  
++ レイヤー  
++ アンカー  
++ Canvas Scaler をスクリーンサイズに合わせる  
