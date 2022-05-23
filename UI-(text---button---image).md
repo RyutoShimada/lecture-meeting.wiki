@@ -3,9 +3,6 @@
 <br>
 ![スクリーンショット 2022-05-20 183937](https://user-images.githubusercontent.com/75156278/169507777-de5a8183-203a-4bc3-8e3f-5234b47fdb30.png)  
 タイトルシーンに使われたり、ゲーム中のスコアやメニューボタンに使われる  
-<br>
-![101c585816efd5dfad324621e1516213_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169509550-d71c68f8-49d9-4482-ac5e-62a39ea3dfa5.gif)  
-Gameシーン上には存在しないので、GameObjectなどとは干渉しない
 # Text
 文字を表示できる  
 ## 1. Text を作成
