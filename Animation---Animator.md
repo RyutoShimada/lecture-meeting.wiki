@@ -292,25 +292,3 @@ AnimationStateName に **MoveRight** と入力してください
 実行して、アニメーションが再生されていれば大丈夫です！  
 他の Animation State を入力して、再生されるか試してみてください  
 これでプログラムからアニメーションを再生させることが出来るようになりました  
-# 実践
-Animation と UI を使って、タイトルシーンを作ってみましょう！  
-[https://assetstore.unity.com/packages/2d/characters/sunny-land-103349#description](https://assetstore.unity.com/packages/2d/characters/sunny-land-103349#description) からアセットをダウンロードして下さい  
-※今回は、アセットを選んでいると時間がかかるので、全員同じアセットを使ってもらいます  
-<br>
-## 必須条件
-+ タイトル
-+ スタートボタン (押したらConsol に "シーン遷移" と表示する)
-+ 背景
-+ 何かしらアニメーションしていること
-## ロゴ作成サイト
-[https://ja.cooltext.com/](https://ja.cooltext.com/) このサイトでタイトルロゴを作成できます  
-<br>
-![スクリーンショット 2022-05-23 230715](https://user-images.githubusercontent.com/75156278/169838707-6af9ee28-3600-4832-a815-503a89325427.png)  
-ロゴのスタイルを選んで  
-<br>
-![スクリーンショット 2022-05-23 230823](https://user-images.githubusercontent.com/75156278/169838766-31d24c11-ed15-4ec0-bd41-6671abecfaca.png)  
-タイトルを入力して  
-![スクリーンショット 2022-05-23 230925](https://user-images.githubusercontent.com/75156278/169838836-8b30904f-a125-41f9-a562-c0b4cab4cf30.png)  
-色とかも変えられます  
-<br>
-変更出来たら Create Logo で保存
