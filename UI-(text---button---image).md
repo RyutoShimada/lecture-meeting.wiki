@@ -138,7 +138,19 @@ No Function -> Text -> string text を左クリック
 <img src="https://user-images.githubusercontent.com/75156278/169733946-66a82fb1-512d-42c1-83f5-be01ad261f38.gif" width="600" height="400">  
 ボタンを押したタイミングで、文字が変わりましたね  
 ### On Click() で Image を変更する
+作った Imageオブジェクトをアサインしてみましょう
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/169736070-8689b1d7-b832-4047-ae99-d4ba45a3f612.gif" width="500" height="600">  
+No Function -> Imgae -> Sprite sprite を左クリック  
+すると、Sprite をアサインできるところが出てきます  
+そこに**スマイル2**をアサインしてみましょう  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/169736334-19ab6fb7-7a00-4de8-b704-6f2369012269.gif" width="600" height="400">  
+ボタンを押したタイミングで、画像が変わりましたね  
+<br>
+このように、プログラミングを書かなくても、ボタンを押すことで機能(関数)を呼び出すことが出来ます  
 ## 3. プログラミングと組み合わせる
+先程は Unity既存のオブジェクトの機能を呼び出していましたが、基本的には自分で作ったオブジェクトの機能(関数)を呼び出すことがほとんどです  
 
 # 注意
 ・レイヤー  
