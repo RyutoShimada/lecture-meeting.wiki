@@ -23,7 +23,7 @@ Gameウィンドウの左下に小さく出ている
 おかしい... 一定の大きさを越えると消えてしまいますね  
 これは、TextObject の Width と Height の大きさを FontSize が越えた時に、はみ出して表示させるか、改行させるかという設定が原因です  
 現状は、縦にも横にもはみ出さずに改行しようとしているので、表示しきれずに消えている状態です  
-2ヵ所の設定を変更することで、消えなくなります  
+次の設定を変更することで、消えなくなります  
 ### Horizontal Overflow & Vertical Overflow
 ![スクリーンショット 2022-05-20 185238](https://user-images.githubusercontent.com/75156278/169511330-2f4abfab-2d32-41f4-928a-fc8de5040ce6.png)  
 Inspector / Text / Paragraph / Horizontal Overflow & Vertical Overflow を Wrap から Overflow に変更してください  
@@ -71,6 +71,11 @@ Font にアタッチして、テキストの見た目が変わっていれば大
 <br>
 <img src="https://user-images.githubusercontent.com/75156278/169643734-b7d83ac4-4db1-4c78-a3e0-7e8262e6875a.gif" width="600" height="400">  
 このように、スクリプトからテキストを変更することもできます  
+## 4.ちょっとした注意
+Text の大きさは、**Scale ではなく、Font Size** で変更してください  
+<br>
+![スクリーンショット 2022-05-23 111321](https://user-images.githubusercontent.com/75156278/169730945-5e6e2b25-7fa7-4b90-8790-b4c7df2fd825.png)  
+このように Scale で大きさを変更すると、ぼやけてしまうので注意してください  
 
 # Image
 画像を表示できる  
