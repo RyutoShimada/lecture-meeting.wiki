@@ -40,7 +40,12 @@ Sprite をペイントみたいに扱えるようにするために、Palette �
 <br>
 ![77f896122be99a47d6e6786499ed1263_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169954652-b5c210d3-a55a-4dde-a09c-8173fafe3c6f.gif)  
 作成した Sprite をドラッグ＆ドロップ  
-
+### 選択と移動ツール
+### ペイントブラシツール
+### ボックス塗りつぶしツール
+### ピッカーツール
+### 消しゴムツール
+### 塗りつぶしツール
 ## コライダー
 
 # 注意
