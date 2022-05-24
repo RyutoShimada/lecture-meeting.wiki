@@ -3,7 +3,7 @@
 <br>
 ![ae94b326622dc9dd0b3e7144f43bc5d3_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169950676-55b29ec3-4d03-481d-8fd5-a00ee0688f09.gif)  
 # Tilemap を作っていく
-## 作成
+## 2D Tilemap Editor をインポートする
 ![スクリーンショット 2022-05-24 132007](https://user-images.githubusercontent.com/75156278/169950940-ba4865d3-9ce0-4fb8-b4eb-9b50b30fbddb.png)  
 Window -> Package Manager を左クリック  
 <br>
@@ -13,7 +13,17 @@ Packages: Unity Registry に変更
 ![スクリーンショット 2022-05-24 132509](https://user-images.githubusercontent.com/75156278/169951098-a61cc509-a051-4ef4-9fef-3cb1e3e04186.png)  
 2D Tilemap Editor を Unlock もしくは Import  
 
+## Tilemap を作成
+![スクリーンショット 2022-05-24 134848](https://user-images.githubusercontent.com/75156278/169951558-e572a29d-e17b-4b12-bfb9-5a2e316bbdd9.png)  
+Hierarchy を右クリック -> 2D Object -> Tilemap -> Rectangular を左クリック  
+<br>
+見下ろすタイプの2Dマップを作りたい方は、Tilemap Renderer の Order in Layer を-1にしましょう  
+<br>
+![スクリーンショット 2022-05-24 135314](https://user-images.githubusercontent.com/75156278/169951967-098133f1-5885-4db8-9819-56ced74bbb37.png)  
+こうすることで、Spriteの描画順を決めることが出来ます  
+
 ## 基本操作
+
 
 ## コライダー
 
