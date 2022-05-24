@@ -23,7 +23,22 @@ Hierarchy を右クリック -> 2D Object -> Tilemap -> Rectangular を左クリ
 こうすることで、Spriteの描画順を決めることが出来ます  
 
 ## 基本操作
-
+このままだと、ペイントのように編集できないので、Palette を出します  
+<br>
+![スクリーンショット 2022-05-24 135753](https://user-images.githubusercontent.com/75156278/169952521-5f94c011-8615-4f30-b2c3-1d1173a7dcfa.png)  
+Window -> 2D -> Tile Palette を左クリック  
+できたら、見やすい位置にドラッグ＆ドロップしてください  
+<br>
+次に配置する Sprite を作ります  
+<br>
+![スクリーンショット 2022-05-24 140125](https://user-images.githubusercontent.com/75156278/169952877-71480751-081e-448b-adb5-62fc9daa75f7.png)  
+Projectウィンドウ内で右クリック -> Create -> 2D -> Sprite -> Square を左クリック  
+<br>
+![6cd06dc2003915663e4f0c80a810bad1_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169954410-0ff6c1c3-ff14-419e-ab92-9c3aadb490f7.gif)  
+Sprite をペイントみたいに扱えるようにするために、Palette を作成する
+<br>
+![77f896122be99a47d6e6786499ed1263_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169954652-b5c210d3-a55a-4dde-a09c-8173fafe3c6f.gif)  
+作成した Sprite をドラッグ＆ドロップ  
 
 ## コライダー
 
