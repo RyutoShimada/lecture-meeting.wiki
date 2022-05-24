@@ -63,7 +63,17 @@ Hierarchy / Grid / Inspector / Grid で調整する
 ### 塗りつぶしツール
 <img src="https://user-images.githubusercontent.com/75156278/170007397-2b92700c-da4e-427e-864c-c8f24728ab94.gif" width="700" height="400">  
 
+### Edit
+Edit を使うことで、よく使う組み合わせなどを作ることが出来ます  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/170022009-fe57732e-40cc-4df9-a08b-af72c0880ee5.gif" width="700" height="400">  
+ブラシ -> Sprite を選択 -> Edit -> 配置 -> Edit(セーブ) これを繰り返す  
+
 ## コライダー
+Tilemap で作ったオブジェクトにコライダーを付けることが出来ます  
+<br>
+<img src="https://user-images.githubusercontent.com/75156278/170020676-e9c3a6dd-0135-44fe-a420-64bc535688b2.png" width="400" height="700">  
+Tilemap / Inspector に Add Component で Tilemap Collider 2D をアタッチします  
 
 # 注意
 ![スクリーンショット 2022-05-23 232612](https://user-images.githubusercontent.com/75156278/169845685-465bd61e-a894-4934-804a-9553e6e73c39.png)  
