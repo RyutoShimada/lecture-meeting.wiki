@@ -36,7 +36,7 @@ Window -> 2D -> Tile Palette を左クリック
 Projectウィンドウ内で右クリック -> Create -> 2D -> Sprite -> Square を左クリック  
 <br>
 ![6cd06dc2003915663e4f0c80a810bad1_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169954410-0ff6c1c3-ff14-419e-ab92-9c3aadb490f7.gif)  
-Sprite をペイントみたいに扱えるようにするために、Palette を作成する
+Sprite をペイントみたいに扱えるようにするために、Palette を作成する  
 <br>
 ![77f896122be99a47d6e6786499ed1263_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169954652-b5c210d3-a55a-4dde-a09c-8173fafe3c6f.gif)  
 作成した Sprite をドラッグ＆ドロップ  
