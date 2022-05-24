@@ -23,7 +23,8 @@ Hierarchy を右クリック -> 2D Object -> Tilemap -> Rectangular を左クリ
 こうすることで、Spriteの描画順を決めることが出来ます  
 
 ## 基本操作
-このままだと、ペイントのように編集できないので、Palette を出します  
+このままだと、ペイントのように編集できないので、Palette
+ウィンドウを出します  
 <br>
 ![スクリーンショット 2022-05-24 135753](https://user-images.githubusercontent.com/75156278/169952521-5f94c011-8615-4f30-b2c3-1d1173a7dcfa.png)  
 Window -> 2D -> Tile Palette を左クリック  
