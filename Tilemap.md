@@ -40,6 +40,10 @@ Sprite をペイントみたいに扱えるようにするために、Palette �
 <br>
 ![77f896122be99a47d6e6786499ed1263_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169954652-b5c210d3-a55a-4dde-a09c-8173fafe3c6f.gif)  
 作成した Sprite をドラッグ＆ドロップ  
+### Sprite のサイズがグリッド線と合わなかったら
+<img src="https://user-images.githubusercontent.com/75156278/170005154-34231268-462f-402b-b0bf-470f252639b9.gif" width="700" height="400">  
+Hierarchy / Grid / Inspector / Grid で調整する  
+置き方も色々あるので確認してください  
 ### 選択と移動ツール
 ### ペイントブラシツール
 ### ボックス塗りつぶしツール
