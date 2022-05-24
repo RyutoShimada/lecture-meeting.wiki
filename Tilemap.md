@@ -1,5 +1,21 @@
 # Tilemap を使って出来ること  
-マップを簡単に作ることが出来る  
+2Dのマップを簡単に作ることが出来る  
+<br>
+![ae94b326622dc9dd0b3e7144f43bc5d3_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/75156278/169950676-55b29ec3-4d03-481d-8fd5-a00ee0688f09.gif)  
+# Tilemap を作っていく
+## 作成
+![スクリーンショット 2022-05-24 132007](https://user-images.githubusercontent.com/75156278/169950940-ba4865d3-9ce0-4fb8-b4eb-9b50b30fbddb.png)  
+Window -> Package Manager を左クリック  
+<br>
+![スクリーンショット 2022-05-24 132439](https://user-images.githubusercontent.com/75156278/169951011-81c77640-6f9c-4760-a2e2-7ab3325b77f8.png)  
+Packages: Unity Registry に変更  
+<br>
+![スクリーンショット 2022-05-24 132509](https://user-images.githubusercontent.com/75156278/169951098-a61cc509-a051-4ef4-9fef-3cb1e3e04186.png)  
+2D Tilemap Editor を Unlock もしくは Import  
+
+## 基本操作
+
+## コライダー
 
 # 注意
 ![スクリーンショット 2022-05-23 232612](https://user-images.githubusercontent.com/75156278/169845685-465bd61e-a894-4934-804a-9553e6e73c39.png)  
