@@ -42,14 +42,27 @@ Sprite をペイントみたいに扱えるようにするために、Palette �
 作成した Sprite をドラッグ＆ドロップ  
 ### Sprite のサイズがグリッド線と合わなかったら
 <img src="https://user-images.githubusercontent.com/75156278/170005154-34231268-462f-402b-b0bf-470f252639b9.gif" width="700" height="400">  
+
 Hierarchy / Grid / Inspector / Grid で調整する  
 置き方も色々あるので確認してください  
 ### 選択と移動ツール
+<img src="https://user-images.githubusercontent.com/75156278/170006093-c2a95aab-48b8-41f1-8b9d-38ad9b31273d.gif" width="700" height="400">  
+
 ### ペイントブラシツール
+<img src="https://user-images.githubusercontent.com/75156278/170006268-5e62de54-3725-413b-847a-44bf04331fda.gif" width="700" height="400">  
+
 ### ボックス塗りつぶしツール
+<img src="https://user-images.githubusercontent.com/75156278/170006429-f55bb03f-6c20-4a50-b585-61275952553b.gif" width="700" height="400">  
+
 ### ピッカーツール
+<img src="https://user-images.githubusercontent.com/75156278/170006574-b2bd1a0a-fd45-4ca4-88e6-209bcc225105.gif" width="700" height="400">  
+
 ### 消しゴムツール
+<img src="https://user-images.githubusercontent.com/75156278/170007243-838f7afb-89e2-45c0-8cb8-0d495a07fee4.gif" width="700" height="400">  
+
 ### 塗りつぶしツール
+<img src="https://user-images.githubusercontent.com/75156278/170007397-2b92700c-da4e-427e-864c-c8f24728ab94.gif" width="700" height="400">  
+
 ## コライダー
 
 # 注意
