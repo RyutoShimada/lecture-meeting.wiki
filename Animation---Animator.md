@@ -238,8 +238,8 @@ Animationsフォルダから MoveRight 以外の Animation をそれぞれアサ
 ### ・Root Motion
 Position をアニメーションさせる時は、Root Motion に気を付ける必要があります  
 ChangeColorRedAnimation、ChangeImageAnimation、RotateAnimation に注目してください  
-それぞれの Animation で、Position はアニメーションされていませんが、
-Position.x は 0に設定されているので、0に向かってアニメーションしてしまいます  
+それぞれの Animation で、Position はアニメーションさせていませんが、
+アニメーション作成時のPosition.x は 0に設定されているので、0に向かってアニメーションしてしまいます  
 この問題を解決してくれるのが、**Apply Root Motion** です  
 <br>
 ![スクリーンショット 2022-05-18 165237](https://user-images.githubusercontent.com/75156278/168992059-789b2169-da9d-41ac-bb08-f88bfa797ccb.png)  
