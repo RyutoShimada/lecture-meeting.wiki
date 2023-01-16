@@ -258,6 +258,7 @@ Square(GameObject) -> Inspector -> Animator -> Apply Root Motion にチェック
 Transition -> Inspector -> 赤い枠に注目してください  
 これは、前後の2つのアニメーションをどのように遷移させるかを設定する項目です  
 2Dではほとんど使わないので、前のアニメーションが終わってから、次のアニメーションを再生するようにしましょう  
+※もしくは、Has Exit Time のチェックを外しましょう
 <br>
 <img src="https://user-images.githubusercontent.com/75156278/168999533-3d8b692d-6ab3-4073-aeee-8135ce12f624.gif" width="500" height="300">  
 この動作を全ての Transition で行ってください  
